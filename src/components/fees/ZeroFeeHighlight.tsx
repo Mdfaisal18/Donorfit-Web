@@ -145,8 +145,11 @@ export default function ZeroFeeHighlight({
   addon,
   id = 'zero-fee',
   className = '',
+  showReceipt = true,
 }: {
   variant?: 'receipt' | 'flow';
+  /** Receipt variant only: false hides the example €100 receipt card and keeps the message alone. */
+  showReceipt?: boolean;
   /** Slug of a paid add-on module (common:products.<slug>) to show the add-on price note. */
   addon?: 'membership' | 'sponsorship' | 'qurbani' | 'money-pool' | 'water-well';
   id?: string;
@@ -207,9 +210,9 @@ export default function ZeroFeeHighlight({
             aria-hidden="true"
             className="pointer-events-none absolute -left-40 -top-48 -z-10 h-[34rem] w-[34rem] rounded-full bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--color-brand-300)_45%,transparent),transparent)]"
           />
-          <div className="grid gap-12 p-6 sm:p-10 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-16 lg:p-16">
+          <div className={`grid gap-12 p-6 sm:p-10 lg:items-center lg:gap-16 lg:p-16 ${showReceipt ? 'lg:grid-cols-[1.1fr_1fr]' : ''}`}>
             {message}
-            <DonationReceipt />
+            {showReceipt && <DonationReceipt />}
           </div>
         </div>
       </div>

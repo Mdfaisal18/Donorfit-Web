@@ -1,12 +1,13 @@
 {
   "hero": {
     "badge": "Integrations",
-    "title": "Connect Donorfit with the Tools You Already Use.",
-    "body": "Simplify your fundraising operations by connecting Donorfit with payment providers and email platforms. Manage payments and communication more efficiently from one place.",
+    "title": "Payment gateway solutions",
+    "body": "Never miss a donation again. Connect Donorfit with the payment providers your NGO already trusts and let supporters give the way they prefer: SEPA Direct Debit, Card, PayPal, Apple Pay, Google Pay, iDEAL and more. Every payment option managed from one place, so more donors complete their donations and more funds reach your cause.",
     "jumpPayments": "{{count}} payment providers",
     "jumpEmail": "{{count}} email platforms",
     "hubPayments": "Payments",
-    "hubEmail": "Email marketing"
+    "hubEmail": "Email marketing",
+    "supported": "Supported payment gateways"
   },
   "learnMore": "Learn more",
   "learnMoreLabel": "Learn more about the {{name}} integration",
@@ -17,9 +18,131 @@
       "body": "Connect with supported payment providers to give donors convenient ways to make contributions and complete payments.",
       "more": "Payment gateways and methods explained"
     },
+    "smtp": {
+      "eyebrow": "Custom email provider",
+      "title": "E-mail SMTP solutions",
+      "body": "Send donation receipts, confirmations and system notifications from your own domain through the SMTP provider you already use.",
+      "supported": "Supported SMTP providers"
+    },
+    "comms": {
+      "eyebrow": "SMS & WhatsApp",
+      "title": "Communication API's",
+      "body": "Connect a messaging provider to send real-time SMS and WhatsApp notifications to your donors, from donation confirmations to recurring payment alerts.",
+      "providers": {
+        "twilio": {
+          "type": "SMS API",
+          "text": "Reach donors instantly via SMS through Twilio's reliable API, covering 180+ countries with delivery receipts and fallback routing.",
+          "points": [
+            "Donation confirmations",
+            "Payment alerts",
+            "Delivery receipts"
+          ]
+        },
+        "whatsapp": {
+          "type": "Meta Cloud API",
+          "text": "Send verified WhatsApp messages directly to donors via the Meta Cloud API, with pre-approved templates and read receipts.",
+          "points": [
+            "Verified business sender",
+            "Pre-approved templates",
+            "Read receipts"
+          ]
+        }
+      }
+    },
     "email": {
-      "title": "Stay Connected with Your Community",
-      "body": "Connect your email marketing tools to support communication with donors, members and subscribers."
+      "eyebrow": "Newsletters & campaigns",
+      "title": "E-mail Marketing",
+      "body": "Connect your email marketing tools to support communication with donors, members and subscribers.",
+      "providers": {
+        "brevo": "Segment your donors by giving history, interests or campaign, then send targeted newsletters and email campaigns through Brevo to keep every supporter engaged.",
+        "mailchimp": "Organise donors into audiences and segments, then reach each group with tailored newsletters and email marketing campaigns through Mailchimp."
+      },
+      "tags": {
+        "brevo": [
+          "Email campaigns",
+          "Contact lists",
+          "Automation"
+        ],
+        "mailchimp": [
+          "Email campaigns",
+          "Donor Segmentation",
+          "Templates"
+        ]
+      }
+    },
+    "giftaid": {
+      "eyebrow": "UK charities",
+      "title": "Gift Aid",
+      "body": "Boost the value of every eligible UK donation. Claim Gift Aid directly from Donorfit, with no separate tools or manual spreadsheets.",
+      "cardTitle": "HMRC Charities Online",
+      "cardText": "Claim Gift Aid on eligible UK donations directly from Donorfit.",
+      "status": "Set up in Donorfit",
+      "note": "Enter these details once in your Donorfit settings and start claiming Gift Aid.",
+      "steps": {
+        "charity": {
+          "title": "Charity details",
+          "text": "How HMRC identifies your charity. The reference is on HMRC’s recognition letter.",
+          "fields": {
+            "charityId": {
+              "label": "Charity ID",
+              "hint": "HMRC charity reference, e.g. AB12345"
+            },
+            "regulator": {
+              "label": "Regulator",
+              "hint": "Charity Commission, OSCR, CCNI or none"
+            }
+          }
+        },
+        "auth": {
+          "title": "Authentication",
+          "text": "Your charity’s HMRC Government Gateway login for Charities Online.",
+          "fields": {
+            "username": {
+              "label": "Username",
+              "hint": "Government Gateway user ID"
+            },
+            "password": {
+              "label": "Password",
+              "hint": "Government Gateway password"
+            }
+          }
+        }
+      },
+      "breadcrumb": "Settings  /  Integrations  /  Gift Aid"
+    },
+    "domain": {
+      "eyebrow": "Your brand, your address",
+      "title": "Custom domain",
+      "body": "Run your donation forms and your entire Donorfit CRM on your own domain. Supporters stay on a web address they recognise and trust, from the first click to the success page.",
+      "exampleDefault": "your-ngo.donorfit.com",
+      "exampleForms": "donate.your-ngo.org",
+      "uses": {
+        "forms": {
+          "title": "Donation forms",
+          "text": "Every donation form and campaign page runs on your own domain.",
+          "example": "donate.your-ngo.org"
+        },
+        "crm": {
+          "title": "Complete CRM",
+          "text": "Your team manages donors, donations and reports under your own domain.",
+          "example": "crm.your-ngo.org"
+        }
+      },
+      "note": "Example addresses: use a domain or subdomain your organisation owns.",
+      "features": {
+        "trust": {
+          "title": "Brand Trust",
+          "text": "Supporters see your own name in every address, which builds confidence to give."
+        },
+        "ssl": {
+          "title": "Wildcard SSL",
+          "text": "Your domain and its subdomains are served securely over HTTPS."
+        },
+        "cdn": {
+          "title": "Global Edge CDN",
+          "text": "Forms and pages load quickly for supporters wherever they are."
+        }
+      }
     }
   },
   "providers": {

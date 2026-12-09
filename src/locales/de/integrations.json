@@ -1,12 +1,13 @@
 {
   "hero": {
     "badge": "Integrationen",
-    "title": "Verbinden Sie Donorfit mit den Tools, die Sie bereits nutzen.",
-    "body": "Vereinfachen Sie Ihre Fundraising-Abläufe, indem Sie Donorfit mit Zahlungs­anbietern und E-Mail-Plattformen verbinden. So verwalten Sie Zahlungen und Kommunikation effizienter an einem Ort.",
+    "title": "Zahlungs-Gateway-Lösungen",
+    "body": "Verpassen Sie keine Spende mehr. Verbinden Sie Donorfit mit den Zahlungs­anbietern, denen Ihre Organisation bereits vertraut, und lassen Sie Unterstützer:innen so spenden, wie sie möchten: per SEPA-Lastschrift, Karte, PayPal, Apple Pay, Google Pay, iDEAL und mehr. Alle Zahlungsoptionen an einem Ort verwaltet – damit mehr Spender:innen ihre Spenden abschließen und mehr Mittel bei Ihrem Anliegen ankommen.",
     "jumpPayments": "{{count}} Zahlungs­anbieter",
     "jumpEmail": "{{count}} E-Mail-Plattformen",
     "hubPayments": "Zahlungen",
-    "hubEmail": "E-Mail-Marketing"
+    "hubEmail": "E-Mail-Marketing",
+    "supported": "Unterstützte Zahlungs-Gateways"
   },
   "learnMore": "Mehr erfahren",
   "learnMoreLabel": "Mehr über die {{name}}-Integration erfahren",
@@ -17,9 +18,131 @@
       "body": "Verbinden Sie unterstützte Zahlungs­anbieter, damit Spender:innen bequem beitragen und Zahlungen abschließen können.",
       "more": "Zahlungs-Gateways und Zahlungsmethoden im Überblick"
     },
+    "smtp": {
+      "eyebrow": "Eigener E-Mail-Anbieter",
+      "title": "E-Mail-SMTP-Lösungen",
+      "body": "Versenden Sie Zuwendungs­bestätigungen, Bestätigungen und Systembenachrichtigungen über Ihre eigene Domain – mit dem SMTP-Anbieter, den Sie bereits nutzen.",
+      "supported": "Unterstützte SMTP-Anbieter"
+    },
+    "comms": {
+      "eyebrow": "SMS & WhatsApp",
+      "title": "Kommunikations-APIs",
+      "body": "Verbinden Sie einen Messaging-Anbieter, um Spender:innen in Echtzeit per SMS und WhatsApp zu benachrichtigen – von Spendenbestätigungen bis zu Hinweisen zu wiederkehrenden Zahlungen.",
+      "providers": {
+        "twilio": {
+          "type": "SMS-API",
+          "text": "Erreichen Sie Spender:innen sofort per SMS über die zuverlässige API von Twilio – in über 180 Ländern, mit Zustellbestätigungen und Ausweich-Routing.",
+          "points": [
+            "Spendenbestätigungen",
+            "Zahlungshinweise",
+            "Zustellbestätigungen"
+          ]
+        },
+        "whatsapp": {
+          "type": "Meta Cloud API",
+          "text": "Senden Sie verifizierte WhatsApp-Nachrichten direkt an Spender:innen über die Meta Cloud API – mit vorab genehmigten Vorlagen und Lesebestätigungen.",
+          "points": [
+            "Verifizierter Business-Absender",
+            "Vorab genehmigte Vorlagen",
+            "Lesebestätigungen"
+          ]
+        }
+      }
+    },
     "email": {
-      "title": "Bleiben Sie mit Ihrer Community in Verbindung",
-      "body": "Verbinden Sie Ihre E-Mail-Marketing-Tools, um die Kommunikation mit Spender:innen, Mitgliedern und Abonnent:innen zu unterstützen."
+      "eyebrow": "Newsletter & Kampagnen",
+      "title": "E-Mail-Marketing",
+      "body": "Verbinden Sie Ihre E-Mail-Marketing-Tools, um die Kommunikation mit Spender:innen, Mitgliedern und Abonnent:innen zu unterstützen.",
+      "providers": {
+        "brevo": "Segmentieren Sie Ihre Spender:innen nach Spendenhistorie, Interessen oder Kampagne und versenden Sie gezielte Newsletter und E-Mail-Kampagnen über Brevo, damit alle Unterstützer:innen engagiert bleiben.",
+        "mailchimp": "Ordnen Sie Spender:innen in Zielgruppen und Segmente ein und erreichen Sie jede Gruppe mit passenden Newslettern und E-Mail-Marketing-Kampagnen über Mailchimp."
+      },
+      "tags": {
+        "brevo": [
+          "E-Mail-Kampagnen",
+          "Kontaktlisten",
+          "Automatisierung"
+        ],
+        "mailchimp": [
+          "E-Mail-Kampagnen",
+          "Spender­segmentierung",
+          "Vorlagen"
+        ]
+      }
+    },
+    "giftaid": {
+      "eyebrow": "Britische Wohltätigkeits­organisationen",
+      "title": "Gift Aid",
+      "body": "Steigern Sie den Wert jeder berechtigten Spende aus Großbritannien. Beantragen Sie Gift Aid direkt aus Donorfit – ohne separate Tools oder manuelle Tabellen.",
+      "cardTitle": "HMRC Charities Online",
+      "cardText": "Beantragen Sie Gift Aid für berechtigte britische Spenden direkt aus Donorfit.",
+      "status": "Einrichtung in Donorfit",
+      "note": "Geben Sie diese Angaben einmalig in Ihren Donorfit-Einstellungen ein und beantragen Sie Gift Aid.",
+      "steps": {
+        "charity": {
+          "title": "Angaben zur Organisation",
+          "text": "So identifiziert HMRC Ihre Organisation. Die Referenz steht im Anerkennungsschreiben von HMRC.",
+          "fields": {
+            "charityId": {
+              "label": "Charity ID",
+              "hint": "HMRC-Referenz, z. B. AB12345"
+            },
+            "regulator": {
+              "label": "Aufsichtsbehörde",
+              "hint": "Charity Commission, OSCR, CCNI oder keine"
+            }
+          }
+        },
+        "auth": {
+          "title": "Authentifizierung",
+          "text": "Der HMRC-Government-Gateway-Login Ihrer Organisation für Charities Online.",
+          "fields": {
+            "username": {
+              "label": "Benutzername",
+              "hint": "Government-Gateway-Benutzer-ID"
+            },
+            "password": {
+              "label": "Passwort",
+              "hint": "Government-Gateway-Passwort"
+            }
+          }
+        }
+      },
+      "breadcrumb": "Einstellungen  /  Integrationen  /  Gift Aid"
+    },
+    "domain": {
+      "eyebrow": "Ihre Marke, Ihre Adresse",
+      "title": "Eigene Domain",
+      "body": "Betreiben Sie Ihre Spendenformulare und Ihr gesamtes Donorfit-CRM unter Ihrer eigenen Domain. Unterstützer:innen bleiben auf einer Webadresse, die sie kennen und der sie vertrauen – vom ersten Klick bis zur Erfolgsseite.",
+      "exampleDefault": "your-ngo.donorfit.com",
+      "exampleForms": "spenden.ihre-organisation.de",
+      "uses": {
+        "forms": {
+          "title": "Spendenformulare",
+          "text": "Alle Spendenformulare und Kampagnenseiten laufen unter Ihrer eigenen Domain.",
+          "example": "spenden.ihre-organisation.de"
+        },
+        "crm": {
+          "title": "Komplettes CRM",
+          "text": "Ihr Team verwaltet Spender:innen, Spenden und Berichte unter Ihrer eigenen Domain.",
+          "example": "crm.ihre-organisation.de"
+        }
+      },
+      "note": "Beispieladressen: Nutzen Sie eine Domain oder Subdomain, die Ihrer Organisation gehört.",
+      "features": {
+        "trust": {
+          "title": "Markenvertrauen",
+          "text": "Unterstützer:innen sehen in jeder Adresse Ihren Namen – das schafft Vertrauen beim Spenden."
+        },
+        "ssl": {
+          "title": "Wildcard-SSL",
+          "text": "Ihre Domain und ihre Subdomains werden sicher über HTTPS ausgeliefert."
+        },
+        "cdn": {
+          "title": "Globales Edge-CDN",
+          "text": "Formulare und Seiten laden schnell – egal, wo Ihre Unterstützer:innen sind."
+        }
+      }
     }
   },
   "providers": {

@@ -44,7 +44,7 @@ import {
 import CustomerLogoSection from '../components/social/CustomerLogoSection.tsx';
 import GeneralTestimonialSection from '../components/social/GeneralTestimonialSection.tsx';
 import ZeroFeeHighlight from '../components/fees/ZeroFeeHighlight.tsx';
-import { FeeCalculator, FreeModel } from '../components/fees/FreeModel.tsx';
+import { FreeModel } from '../components/fees/FreeModel.tsx';
 import KeyFigures from '../components/home/KeyFigures.tsx';
 import { registerFaqs } from '../seo/faqSchema.ts';
 /* ------------------------------------------------------------------ *
@@ -336,10 +336,9 @@ export default function PricingPage() {
       </section>
 
       {/* 2b. ZERO FEES (directly after the plan) */}
-      <ZeroFeeHighlight id={`${uid}-fees`} className="!py-0" variant="receipt" />
+      <ZeroFeeHighlight id={`${uid}-fees`} className="!py-0" variant="receipt" showReceipt={false} />
 
-      {/* 2c. FEE CALCULATOR + HOW THE FREE MODEL WORKS */}
-      <FeeCalculator id={`${uid}-calc`} />
+      {/* 2c. HOW THE FREE MODEL WORKS */}
       <FreeModel id={`${uid}-model`} />
 
       {/* 3. OPTIONAL ADD-ONS */}
