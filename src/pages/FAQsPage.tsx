@@ -116,7 +116,7 @@ export default function FAQsPage() {
                     <div className="text-[11px] tabular-nums text-emerald-700 font-semibold mb-2 uppercase tracking-wider">
                       {t('page.categoryLabel', { category: faq.category })}
                     </div>
-                    <p>{faq.answer}</p>
+                    <p className="whitespace-pre-line">{faq.answer}</p>
                     {faq.link && (
                       <p className="mt-3">
                         <HomeLink to={faq.link.to} className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 hover:text-emerald-800">

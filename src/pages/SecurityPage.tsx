@@ -15,7 +15,6 @@ import {
   AlertCircle
 } from 'lucide-react';
 import HomeLink from '../components/home/HomeLink.tsx';
-import GeneralTestimonialSection from '../components/social/GeneralTestimonialSection.tsx';
 import { registerFaqs } from '../seo/faqSchema.ts';
 
 const PILLARS = [
@@ -184,9 +183,6 @@ export default function SecurityPage() {
         </div>
       </section>
 
-      {/* Testimonials (site-wide) */}
-      <GeneralTestimonialSection id="security-testimonials" className="!bg-transparent !py-0" />
-
       {/* 6. SECURITY CONTACT INFORMATION */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="p-8 rounded-2xl bg-neutral-100 border border-neutral-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
@@ -199,8 +195,7 @@ export default function SecurityPage() {
               {t('security.contact.text')}
             </p>
             <div className="pt-1 text-xs tabular-nums font-semibold text-neutral-900">
-              {/* Same verified address as the contact page and imprint. */}
-              <a href={`mailto:${t('contact.email')}`} className="underline underline-offset-2 hover:text-emerald-700">{t('contact.email')}</a> · {t('security.contact.pgp')}
+              <a href={`mailto:${t('security.contact.email')}`} className="underline underline-offset-2 hover:text-emerald-700">{t('security.contact.email')}</a> · {t('security.contact.pgp')}
             </div>
           </div>
 

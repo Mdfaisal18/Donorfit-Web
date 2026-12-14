@@ -60,6 +60,9 @@ const isExternal = (href: string) => /^https?:\/\//.test(href);
 
 /** Integrations page route. */
 const INTEGRATIONS = { path: '/integrations' };
+
+/** Donation forms showcase: its own top-level link, because forms are the main thing leads come to see. */
+const DONATION_FORMS = { path: '/donation-forms' };
 /** Pricing page route. */
 const PRICING_HREF: string | null = '/pricing';
 /** Customer app auth — opens in a new tab so the website stays open (see src/data/links.ts). */
@@ -487,6 +490,21 @@ export default function Navbar() {
               renderMegaPanel({ eyebrow: t('products'), items: PRODUCT_ITEMS, aside: { text: t('notSure') } }),
             )}
 
+            <a
+              href={localize(DONATION_FORMS.path)}
+              onClick={(e) => {
+                if (!isPlainLeftClick(e)) return;
+                e.preventDefault();
+                go(DONATION_FORMS.path);
+              }}
+              aria-current={currentRoute === DONATION_FORMS.path ? 'page' : undefined}
+              className={`rounded-lg px-3 py-2 whitespace-nowrap transition-colors hover:bg-brand-50 hover:text-brand-700 ${focusRing} ${
+                currentRoute === DONATION_FORMS.path ? 'text-neutral-950' : ''
+              }`}
+            >
+              {t('donationForms')}
+            </a>
+
             {renderDesktopDropdown(
               'solutions',
               t('solutions'),
@@ -605,6 +623,17 @@ export default function Navbar() {
       >
         <div className="overflow-hidden">
           <nav aria-label={t('mobileNav')} className="max-h-[calc(100dvh-4.5rem)] space-y-1 overflow-y-auto px-4 pt-2 pb-6 sm:px-6">
+            <a
+              href={localize(DONATION_FORMS.path)}
+              onClick={(e) => {
+                if (!isPlainLeftClick(e)) return;
+                e.preventDefault();
+                go(DONATION_FORMS.path);
+              }}
+              className={`block rounded-lg border-b border-neutral-100 px-3 py-3 text-base font-semibold text-neutral-900 hover:bg-neutral-50 ${focusRing}`}
+            >
+              {t('donationForms')}
+            </a>
             {(
               [
                 ['products', t('products'), PRODUCT_ITEMS],

@@ -220,7 +220,7 @@ const CAMPAIGN_FEATURE_ICONS = [Target, BadgeCheck, HandCoins, QrCode];
 
 type FAQ = { question: string; answer: string; category: string };
 
-const HOME_FAQ_INDEXES = [0, 8, 3, 5, 6, 2, 7];
+const HOME_FAQ_INDEXES = [0, 7, 2, 4, 5, 1, 6];
 
 /* Bento layout + visual treatment per platform feature (same order as PLATFORM_FEATURES). */
 const BENTO = [
@@ -943,7 +943,7 @@ export default function HomePage() {
                     <Plus className="h-4 w-4" aria-hidden="true" />
                   </span>
                 </summary>
-                <p className="px-6 pb-6 pr-16 text-[15px] leading-relaxed text-neutral-600">{faq.answer}</p>
+                <p className="whitespace-pre-line px-6 pb-6 pr-16 text-[15px] leading-relaxed text-neutral-600">{faq.answer}</p>
               </details>
             ))}
           </div>

@@ -1,0 +1,284 @@
+{
+  "hero": {
+    "badge": "Donation forms",
+    "titleLead": "Donation forms that turn",
+    "titleHighlight": "visitors into donors.",
+    "body": "Pick a ready-made form for every cause, make it match your brand in minutes and share it anywhere. Fast, mobile-friendly and with the payment methods your supporters already use.",
+    "signup": "Create your first form free",
+    "demo": "Book a Demo",
+    "highlightsLabel": "Built into every form",
+    "highlights": [
+      {
+        "title": "Unlimited forms",
+        "text": "One for every cause, campaign and event, with no limit.",
+        "wide": true
+      },
+      {
+        "title": "Configurable checkout fields",
+        "text": "Ask only what you need."
+      },
+      {
+        "title": "Multiple payment gateways",
+        "text": "Stripe, PayPal, Mollie and more."
+      },
+      {
+        "title": "Multi-language support",
+        "text": "Donors give in their own language."
+      },
+      {
+        "title": "Customisable success page",
+        "text": "Thank every donor your way."
+      },
+      {
+        "title": "Fully customisable design",
+        "text": "Make every form look like you.",
+        "tags": [
+          "UI",
+          "Fonts",
+          "Layouts",
+          "CSS",
+          "Colours"
+        ]
+      }
+    ],
+    "journey": {
+      "scrollLabel": "Checkout form preview, scrollable",
+      "scrollHint": "Scroll to see the full form"
+    }
+  },
+  "layouts": {
+    "eyebrow": "Form layouts",
+    "title": "Unlimited layouts for every cause and campaign",
+    "body": "Every layout is fully customisable and mobile-friendly, so donors give comfortably on any screen.",
+    "badges": {
+      "custom": "Fully customisable",
+      "mobile": "Mobile-friendly"
+    },
+    "multi": {
+      "name": "Multiple Cause",
+      "tagline": "Let donors support several causes in a single donation.",
+      "variants": [
+        "Donate to multiple causes in one go",
+        "Multiple causes with a donation cart, cause images and causes grouped by category"
+      ],
+      "details": [
+        [
+          {
+            "title": "Several causes, one payment",
+            "text": "Donors support all their causes in a single checkout, so more donations get completed."
+          },
+          {
+            "title": "All your causes on one page",
+            "text": "Every cause listed together, with nothing hidden behind extra clicks."
+          },
+          {
+            "title": "Fastest way to give",
+            "text": "Choosing and paying on one screen means donors finish in moments."
+          },
+          {
+            "title": "Bigger gifts",
+            "text": "Seeing causes side by side encourages donors to add one more."
+          }
+        ],
+        [
+          {
+            "title": "Causes grouped by category",
+            "text": "Organise your causes into categories so donors quickly find what matters to them."
+          },
+          {
+            "title": "An image for every cause",
+            "text": "Upload a photo for each cause to show the impact behind every appeal."
+          },
+          {
+            "title": "Donation cart",
+            "text": "Donors add or skip causes as they browse, then pay for everything at once."
+          },
+          {
+            "title": "Complete donor details",
+            "text": "A detailed checkout collects everything you need to know about each donor."
+          }
+        ]
+      ]
+    },
+    "single": {
+      "name": "Single Campaign",
+      "tagline": "Focus every supporter on one cause with a clear, inspiring form.",
+      "variants": [
+        "A donation form for a single cause",
+        "Several preset amounts to choose from for one cause"
+      ],
+      "notes": [
+        [
+          {
+            "title": "Quantity-based giving",
+            "text": "Donors choose how many units to give and the total updates instantly."
+          },
+          {
+            "title": "One-time or recurring",
+            "text": "Offer the giving frequencies that suit your campaign."
+          },
+          {
+            "title": "Your branding",
+            "text": "Your logo, name and colours on every form."
+          },
+          {
+            "title": "Payment methods of choice",
+            "text": "PayPal, card, Link and more as one-tap buttons."
+          },
+          {
+            "title": "Short donor form",
+            "text": "Ask only for what you need, such as name, e-mail and phone."
+          },
+          {
+            "title": "Donors can cover the fees",
+            "text": "An optional toggle lets donors pay the transaction costs."
+          }
+        ],
+        []
+      ],
+      "details": [
+        [
+          {
+            "title": "One clear goal",
+            "text": "Every supporter focuses on a single cause, with nothing to distract them."
+          },
+          {
+            "title": "Fewest steps to give",
+            "text": "Amount, details and payment on one short form."
+          },
+          {
+            "title": "Made for appeals",
+            "text": "Ideal for emergency appeals, campaigns and events."
+          },
+          {
+            "title": "Easy to share",
+            "text": "Share the form by link, QR code or on your own website."
+          }
+        ],
+        [
+          {
+            "title": "Preset amounts",
+            "text": "Suggested amounts let donors choose with a single tap."
+          },
+          {
+            "title": "Any amount with \"Other\"",
+            "text": "Donors can still enter an amount of their own."
+          },
+          {
+            "title": "Clear donation summary",
+            "text": "The chosen amount and frequency stay visible before checkout."
+          },
+          {
+            "title": "Guide bigger gifts",
+            "text": "Set the amounts to steer donors towards the gift sizes you need."
+          }
+        ]
+      ]
+    },
+    "stepsLabel": "Donor journey",
+    "steps": {
+      "select": "Cause selection",
+      "amount": "Choose amount",
+      "checkout": "Checkout",
+      "success": "Success page"
+    },
+    "variantsLabel": "Form variants"
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "Live in three simple steps",
+    "items": [
+      {
+        "title": "Choose a form",
+        "text": "Start from the form type that fits your cause."
+      },
+      {
+        "title": "Make it yours",
+        "text": "Add your colours, logo, amounts and payment methods."
+      },
+      {
+        "title": "Share and collect",
+        "text": "Embed it, link it or print a QR code and start receiving donations."
+      }
+    ]
+  },
+  "customise": {
+    "eyebrow": "Fully customisable",
+    "title": "Make every form look and feel like you",
+    "body": "Try it: pick a colour and a giving frequency and watch the form update. Your real forms work the same way.",
+    "colourLabel": "Brand colour",
+    "frequencyLabel": "Giving frequency",
+    "colours": {
+      "teal": "Teal",
+      "navy": "Navy",
+      "coral": "Coral",
+      "violet": "Violet"
+    },
+    "oneTime": "One-time",
+    "monthly": "Monthly",
+    "preview": {
+      "organisation": "Your organisation",
+      "campaign": "Clean water for 200 families",
+      "other": "Other amount",
+      "donate": "Donate {{amount}}",
+      "donateMonthly": "Donate {{amount}} / month",
+      "secure": "Secure payment",
+      "impact": "{{amount}} provides clean water for a family",
+      "label": "Interactive example of a customisable Donorfit donation form"
+    },
+    "options": [
+      {
+        "title": "Your brand",
+        "text": "Colours, logo, fonts and imagery that match your website."
+      },
+      {
+        "title": "Impact amounts",
+        "text": "Preset amounts that show what each gift achieves."
+      },
+      {
+        "title": "One-time or recurring",
+        "text": "Let donors choose how often they give."
+      },
+      {
+        "title": "Languages and currencies",
+        "text": "5 languages and 39 currencies for international supporters."
+      },
+      {
+        "title": "Automatic tax receipts",
+        "text": "Receipts sent to donors and stored on their record."
+      },
+      {
+        "title": "Your own domain",
+        "text": "Run forms on a web address your supporters recognise."
+      }
+    ]
+  },
+  "share": {
+    "eyebrow": "Share anywhere",
+    "title": "Put your form wherever your supporters are",
+    "items": {
+      "embed": {
+        "title": "Embed on your website",
+        "text": "Add the form to WordPress, Webflow, Squarespace or any custom website."
+      },
+      "page": {
+        "title": "Hosted donation page",
+        "text": "A ready-made page on your own domain, perfect for email and social media links."
+      },
+      "qr": {
+        "title": "QR code",
+        "text": "Generate a QR code for donation boxes, flyers, posters and events."
+      },
+      "link": {
+        "title": "Shareable link",
+        "text": "Send one link by email, WhatsApp or SMS and let supporters give in seconds."
+      }
+    }
+  },
+  "cta": {
+    "title": "Your next donor is one form away.",
+    "body": "Create your first donation form free and see how quickly supporters give when the experience feels right.",
+    "signup": "Create your first form free",
+    "demo": "Book a Demo"
+  }
+}

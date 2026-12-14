@@ -1379,11 +1379,6 @@ export const FAQS_DATA: FAQItem[] = [
     category: 'General'
   },
   {
-    question: 'Is Donorfit an application for donors to log in, or is it a platform for organizations?',
-    answer: 'Donorfit is an organizational technology platform that powers your nonprofit’s public donation forms, campaign pages, and back-office fundraising operations. Donors receive seamless, branded checkout flows and secure self-service links without needing complex password accounts.',
-    category: 'General'
-  },
-  {
     question: 'Where is Donorfit data hosted and is it GDPR-compliant?',
     answer: 'All Donorfit systems and databases are hosted exclusively within the European Union in ISO/IEC 27001-certified data facilities. We operate under strict compliance with the General Data Protection Regulation (GDPR), enforce encryption at rest and in transit, and never sell or transfer donor data.',
     category: 'Security & Compliance'

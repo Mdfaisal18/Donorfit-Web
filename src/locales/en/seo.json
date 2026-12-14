@@ -20,6 +20,10 @@
       "title": "Online Donation Software for NGOs & Charities | Donorfit",
       "description": "Collect one-off and recurring donations online: donation forms for your website, the payment gateway you choose and donor records in one place. 0% fees for organisations."
     },
+    "/donation-forms": {
+      "title": "Customisable Donation Forms for NGOs & Charities | Donorfit",
+      "description": "Explore every Donorfit donation form: one-time, recurring, campaign, sponsorship, membership, Water for All, Qurbani and MoneyPool. Brand them, embed them and accept SEPA, card, PayPal and more."
+    },
     "/recurring-management": {
       "title": "Recurring Payment Management for Nonprofits | Donorfit",
       "description": "Recurring donation management for nonprofits: monthly and annual giving, recurring membership payments and sponsorship payment management with supported gateways."

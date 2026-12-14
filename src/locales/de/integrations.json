@@ -143,6 +143,48 @@
           "text": "Formulare und Seiten laden schnell – egal, wo Ihre Unterstützer:innen sind."
         }
       }
+    },
+    "receipt": {
+      "eyebrow": "Zuwendungsbestätigungen",
+      "title": "Spendenbescheinigung",
+      "body": "Geben Sie jedem Spender eine Bescheinigung, auf die er sich verlassen kann. Nutzen Sie das amtliche Muster mit Hinweisen zur Steuerbefreiung, Unterschrift und Stempel oder gestalten Sie Ihre eigene Bescheinigung. Spender laden sie im Spenderportal herunter, und Sie können den Versand automatisch planen.",
+      "features": {
+        "official": {
+          "title": "Amtliches Muster",
+          "text": "Mit Hinweisen zur Steuerbefreiung, Unterschrift und Stempel, bereit fürs Finanzamt."
+        },
+        "custom": {
+          "title": "Anpassbare Bescheinigung",
+          "text": "Ihr eigenes Layout, Ihre Texte und Ihr Branding."
+        },
+        "schedule": {
+          "title": "Geplanter Versand",
+          "text": "Bescheinigungen automatisch zum gewünschten Termin an Ihre Spender senden."
+        }
+      },
+      "breadcrumb": "Spenderportal › Spendenbescheinigungen",
+      "doc": {
+        "org": "Name Ihrer Organisation",
+        "subtitle": "Bestätigung über Geldzuwendungen",
+        "title": "Spendenbescheinigung",
+        "amountLabel": "Summe der Zuwendungen",
+        "amount": "1.240,00 €",
+        "clause": "Hinweis zur Steuerbefreiung",
+        "signature": "Unterschrift",
+        "stamp": "Stempel"
+      },
+      "portal": {
+        "title": "Ihre Spendenbescheinigungen",
+        "current": "Laufendes Jahr",
+        "past": "Vorjahr",
+        "download": "Herunterladen"
+      },
+      "schedule": {
+        "title": "Geplanter Versand",
+        "text": "Jahresbescheinigungen automatisch an alle Spender.",
+        "when": "Nächster Versand: 15. Januar"
+      },
+      "note": "Spender laden Bescheinigungen für das laufende und alle vergangenen Jahre in ihrem eigenen Portal herunter."
     }
   },
   "providers": {
@@ -328,7 +370,6 @@
       ],
       "offered": [
         "SEPA-Lastschrift",
-        "Bacs-Lastschrift (UK)",
         "Einmalige und wiederkehrende Zahlungen"
       ],
       "benefits": [

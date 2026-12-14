@@ -384,13 +384,13 @@ console.log(`prerender-routes: wrote ${redirects} redirect pages for retired URL
     '- Book a demo: https://calendly.com/donorfit/30min',
     '- Product documentation: https://docs.myfundbox.com/',
     '',
-    ...section('Products', ['/donations', '/recurring-management', '/membership', '/sponsorship', '/orphan-sponsorship', '/money-pool', '/water-for-all', '/qurbani', '/donor-portal', '/campaign-management', '/reporting-and-insights']),
+    ...section('Products', ['/donations', '/donation-forms', '/recurring-management', '/membership', '/sponsorship', '/orphan-sponsorship', '/money-pool', '/water-for-all', '/qurbani', '/donor-portal', '/campaign-management', '/reporting-and-insights']),
     ...section('Pricing and answers', ['/pricing', '/faqs', '/security']),
     ...section('Payment gateways and integrations', ['/payment-gateways', '/integrations', ...Object.keys(en).filter((r) => r.startsWith('/integrations/'))]),
     ...section('Solutions by organisation type', Object.keys(en).filter((r) => r.startsWith('/solutions/'))),
     ...section('Company', ['/', '/about', '/contact', '/partners']),
     ...section('Resources', ['/blog', '/guides', '/case-studies', ...posts]),
-    ...section('Deutsch (German pages)', ['/', '/donations', '/pricing', '/faqs', '/payment-gateways', '/integrations', '/membership', '/sponsorship', '/money-pool', '/water-for-all', '/qurbani', '/donor-portal', '/about', '/contact'], de),
+    ...section('Deutsch (German pages)', ['/', '/donations', '/donation-forms', '/pricing', '/faqs', '/payment-gateways', '/integrations', '/membership', '/sponsorship', '/money-pool', '/water-for-all', '/qurbani', '/donor-portal', '/about', '/contact'], de),
     ...section('Optional', ['/privacy-policy', '/terms', '/refund-policy', '/cookie-policy', '/impressum', '/accessibility']),
   ].join('\n');
   fs.writeFileSync(path.join(dist, 'llms.txt'), txt);

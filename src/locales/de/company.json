@@ -643,6 +643,7 @@
     "contact": {
       "title": "Sicherheitsanfragen & Meldung von Schwachstellen",
       "text": "Wenn Ihr Sicherheits- oder Compliance-Team einen individuellen Sicherheitsfragebogen oder eine Prüfung des AVV benötigt oder eine mögliche Schwachstelle melden möchte, wenden Sie sich direkt an unser Sicherheitsteam:",
+      "email": "security@donorfit.com",
       "pgp": "Wir beantworten jede Sicherheitsmeldung",
       "button": "Compliance-Team kontaktieren"
     }

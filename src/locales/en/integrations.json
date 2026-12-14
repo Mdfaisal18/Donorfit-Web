@@ -143,6 +143,48 @@
           "text": "Forms and pages load quickly for supporters wherever they are."
         }
       }
+    },
+    "receipt": {
+      "eyebrow": "Tax receipts",
+      "title": "Donation Receipt",
+      "body": "Give every donor a receipt they can rely on. Use the official form with tax exemption clauses, signature and stamp or design a receipt of your own. Donors download them from their portal and you can schedule delivery automatically.",
+      "features": {
+        "official": {
+          "title": "Official form",
+          "text": "Tax exemption clauses, signature and stamp included, ready for the tax office."
+        },
+        "custom": {
+          "title": "Customisable receipt",
+          "text": "Your own layout, wording and branding."
+        },
+        "schedule": {
+          "title": "Scheduled delivery",
+          "text": "Send receipts to your donors automatically on the date you choose."
+        }
+      },
+      "breadcrumb": "Donor portal › Donation receipts",
+      "doc": {
+        "org": "Your Organization Name",
+        "subtitle": "Confirmation of donations",
+        "title": "Donation Receipt",
+        "amountLabel": "Total donations",
+        "amount": "€1,240.00",
+        "clause": "Tax exemption clause",
+        "signature": "Signature",
+        "stamp": "Stamp"
+      },
+      "portal": {
+        "title": "Your donation receipts",
+        "current": "Current year",
+        "past": "Past year",
+        "download": "Download"
+      },
+      "schedule": {
+        "title": "Scheduled delivery",
+        "text": "Annual receipts sent to all donors automatically.",
+        "when": "Next delivery: 15 January"
+      },
+      "note": "Donors download receipts for the current year and every past year from their own portal."
     }
   },
   "providers": {

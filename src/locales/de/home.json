@@ -206,7 +206,8 @@
           "PayPal",
           "GoCardless",
           "Mollie",
-          "Micropayment"
+          "Micropayment",
+          "TWINT (via Payrexx)"
         ]
       },
       {

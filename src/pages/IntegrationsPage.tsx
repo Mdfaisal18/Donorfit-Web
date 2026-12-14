@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ArrowUp, Building2, Check, ChevronDown, CreditCard, Eye, Gift, Globe2, HandHeart, Hash, KeyRound, Landmark, LayoutDashboard, Lock, Mail, MessageCircle, MessageSquareText, MessagesSquare, Server, ShieldCheck, Sparkles, UserRound } from 'lucide-react';
+import { ArrowRight, ArrowUp, Building2, CalendarClock, Check, ChevronDown, CreditCard, Download, Eye, FileText, Gift, Globe2, HandHeart, Hash, KeyRound, Landmark, LayoutDashboard, Lock, Mail, MessageCircle, MessageSquareText, MessagesSquare, Palette, ReceiptText, ScrollText, Server, ShieldCheck, Sparkles, UserRound } from 'lucide-react';
 import { useModal } from '../context/ModalContext.tsx';
 import { useT, useTx } from '../i18n/index.tsx';
 import { CONTAINER } from '../components/product/ProductKit.tsx';
@@ -71,6 +71,179 @@ function PaymentGateways() {
               </li>
             ))}
           </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Donation receipts: official or custom, portal download, scheduling  */
+/* ------------------------------------------------------------------ */
+
+const RECEIPT_FEATURES = [
+  { key: 'official', Icon: ScrollText, tile: 'bg-emerald-50 text-emerald-600 ring-emerald-100' },
+  { key: 'custom', Icon: Palette, tile: 'bg-indigo-50 text-indigo-600 ring-indigo-100' },
+  { key: 'schedule', Icon: CalendarClock, tile: 'bg-purple-50 text-purple-600 ring-purple-100' },
+] as const;
+
+/** Placeholder text lines in the receipt illustration (widths only, no real content). */
+const RECEIPT_CLAUSE_LINES = ['w-full', 'w-11/12', 'w-4/5'];
+
+function DonationReceipt() {
+  const t = useT('integrations');
+  const thisYear = new Date().getFullYear();
+  const years = [thisYear, thisYear - 1, thisYear - 2];
+
+  return (
+    <section id="donation-receipt" aria-labelledby="receipt-title" className="scroll-mt-24 bg-soft py-20 sm:py-28">
+      <div className={`${CONTAINER} grid gap-10 lg:grid-cols-12 lg:gap-14`}>
+        <div className="lg:col-span-5">
+          <div className="lg:sticky lg:top-28">
+            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-navy-950 text-brand-300">
+              <ReceiptText className="h-6 w-6" aria-hidden="true" />
+            </span>
+            <p className="mt-6 text-xs font-bold uppercase tracking-wider text-brand-700">{t('categories.receipt.eyebrow')}</p>
+            <h2 id="receipt-title" className="mt-2 text-3xl font-extrabold leading-[1.08] text-navy-950 sm:text-[2.6rem]">
+              {t('categories.receipt.title')}
+            </h2>
+            <p className="mt-4 max-w-md text-lg leading-relaxed text-neutral-600">{t('categories.receipt.body')}</p>
+
+            <ul className="mt-8 max-w-md space-y-3">
+              {RECEIPT_FEATURES.map(({ key, Icon, tile }) => (
+                <li key={key} className="flex items-start gap-4 rounded-2xl bg-white p-4 ring-1 ring-neutral-200 transition-shadow hover:shadow-md">
+                  <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ring-1 ${tile}`}>
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="font-bold text-navy-950">{t(`categories.receipt.features.${key}.title`)}</p>
+                    <p className="mt-0.5 text-sm leading-relaxed text-neutral-600">{t(`categories.receipt.features.${key}.text`)}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div className="relative self-start lg:col-span-7">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -inset-6 -z-10 rounded-[3rem] bg-[radial-gradient(60%_60%_at_70%_20%,rgb(0_160_160/0.18),transparent_70%),radial-gradient(50%_50%_at_10%_90%,rgb(16_185_129/0.14),transparent_70%)]"
+          />
+
+          {/* Illustration of the donor portal: a receipt preview, yearly downloads and a delivery schedule. */}
+          <figure className="overflow-hidden rounded-[1.75rem] bg-white shadow-[0_40px_80px_-40px_rgb(0_24_64/0.45)] ring-1 ring-navy-950/5">
+            <div aria-hidden="true" className="flex items-center gap-3 border-b border-neutral-100 bg-neutral-50/80 px-5 py-3">
+              <span className="flex gap-1.5">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F57]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#FEBC2E]" />
+                <span className="h-2.5 w-2.5 rounded-full bg-[#28C840]" />
+              </span>
+              <span className="truncate text-xs font-medium text-neutral-400">{t('categories.receipt.breadcrumb')}</span>
+            </div>
+
+            <div className="grid gap-5 p-5 sm:p-6 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+              {/* the receipt document */}
+              <div aria-hidden="true" className="relative flex flex-col rounded-2xl bg-white p-5 shadow-[0_24px_50px_-28px_rgb(0_24_64/0.45)] ring-1 ring-neutral-200">
+                <div className="flex items-start justify-between gap-3 border-b border-neutral-100 pb-4">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-700 text-xs font-bold text-white">YO</span>
+                    <div>
+                      <p className="text-xs font-bold text-navy-950">{t('categories.receipt.doc.org')}</p>
+                      <p className="text-[10px] text-neutral-400">{t('categories.receipt.doc.subtitle')}</p>
+                    </div>
+                  </div>
+                  <span className="rounded-md bg-brand-50 px-2 py-0.5 text-[10px] font-bold text-brand-800 ring-1 ring-brand-100">PDF</span>
+                </div>
+
+                <p className="mt-4 text-base font-extrabold text-navy-950">{t('categories.receipt.doc.title')}</p>
+                <div className="mt-3 flex items-center justify-between rounded-xl bg-soft px-3 py-2.5 ring-1 ring-neutral-200/80">
+                  <span className="text-[11px] font-semibold text-neutral-500">{t('categories.receipt.doc.amountLabel')}</span>
+                  <span className="text-sm font-extrabold text-navy-950 tabular-nums">{t('categories.receipt.doc.amount')}</span>
+                </div>
+
+                <p className="mt-4 flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-emerald-700">
+                  <ShieldCheck className="h-3.5 w-3.5" />
+                  {t('categories.receipt.doc.clause')}
+                </p>
+                <div className="mt-2 space-y-1.5">
+                  {RECEIPT_CLAUSE_LINES.map((w, i) => (
+                    <span key={i} className={`block h-1.5 rounded-full bg-neutral-200 ${w}`} />
+                  ))}
+                </div>
+
+                <div className="mt-auto flex items-end justify-between gap-4 pt-6">
+                  <div className="min-w-0 flex-1">
+                    <svg viewBox="0 0 120 34" className="h-8 w-28 text-navy-950" fill="none">
+                      <path
+                        d="M4 24c8-14 14-18 16-10s-6 14 2 10 10-16 14-12-2 14 4 12 8-10 12-8 0 8 6 7 10-9 16-8 4 6 10 5 12-6 18-7"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                    <span className="mt-1 block border-t border-neutral-300 pt-1 text-[10px] font-semibold text-neutral-500">{t('categories.receipt.doc.signature')}</span>
+                  </div>
+                  <span className="relative flex h-16 w-16 shrink-0 -rotate-12 flex-col items-center justify-center rounded-full border-2 border-brand-600/70 text-brand-700">
+                    <span className="absolute inset-1 rounded-full border border-dashed border-brand-600/50" />
+                    <Check className="h-4 w-4" />
+                    <span className="text-[8px] font-extrabold uppercase tracking-wider">{t('categories.receipt.doc.stamp')}</span>
+                  </span>
+                </div>
+              </div>
+
+              {/* donor portal downloads + schedule */}
+              <div className="flex flex-col gap-4">
+                <div className="rounded-2xl bg-soft p-4 ring-1 ring-neutral-200/80">
+                  <p className="flex items-center gap-2 text-sm font-bold text-navy-950">
+                    <UserRound className="h-4 w-4 text-brand-600" aria-hidden="true" />
+                    {t('categories.receipt.portal.title')}
+                  </p>
+                  <ul className="mt-3 space-y-2">
+                    {years.map((y, i) => (
+                      <li key={y} className="flex items-center gap-3 rounded-xl bg-white px-3 py-2.5 ring-1 ring-neutral-200">
+                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-700 ring-1 ring-brand-100">
+                          <FileText className="h-4 w-4" aria-hidden="true" />
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-sm font-bold text-navy-950 tabular-nums">{y}</span>
+                          <span className="block text-[11px] text-neutral-500">
+                            {i === 0 ? t('categories.receipt.portal.current') : t('categories.receipt.portal.past')}
+                          </span>
+                        </span>
+                        <span aria-hidden="true" className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-emerald-600 to-brand-700 px-2.5 py-1 text-[11px] font-semibold text-white">
+                          <Download className="h-3 w-3" />
+                          {t('categories.receipt.portal.download')}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="flex items-start gap-3 rounded-2xl bg-white p-4 ring-1 ring-brand-200">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 via-brand-600 to-navy-950 text-white shadow-lg shadow-brand-700/25">
+                    <CalendarClock className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-sm font-bold text-navy-950">{t('categories.receipt.schedule.title')}</p>
+                    <p className="text-xs leading-relaxed text-neutral-600">{t('categories.receipt.schedule.text')}</p>
+                    <p className="mt-2 inline-flex items-center gap-2 rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-800 ring-1 ring-emerald-200">
+                      <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+                      {t('categories.receipt.schedule.when')}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <figcaption className="flex items-center gap-3 bg-gradient-to-r from-emerald-600 via-brand-700 to-navy-950 px-5 py-4 text-sm font-medium text-white sm:px-6">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/25">
+                <Check className="h-4 w-4" aria-hidden="true" />
+              </span>
+              {t('categories.receipt.note')}
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -504,6 +677,7 @@ export default function IntegrationsPage() {
     <div className="home-v2 overflow-x-clip bg-white">
       {/* ------------------------------------------- Payment gateways (page heading) */}
       <PaymentGateways />
+      <DonationReceipt />
       <SmtpSolutions />
       <CommunicationApis />
       <EmailMarketing />

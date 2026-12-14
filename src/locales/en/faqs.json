@@ -7,12 +7,6 @@
       "categoryKey": "general"
     },
     {
-      "question": "Is Donorfit an application for donors to log in, or is it a platform for organizations?",
-      "answer": "Donorfit is an organizational technology platform that powers your nonprofit’s public donation forms, campaign pages, and back-office fundraising operations. Donors receive seamless, branded checkout flows and secure self-service links without needing complex password accounts.",
-      "category": "General",
-      "categoryKey": "general"
-    },
-    {
       "question": "Where is Donorfit data processed and is it GDPR-compliant?",
       "answer": "Donorfit is provided by MYFUNDBOX GmbH in Germany and processes personal data in line with the General Data Protection Regulation (GDPR). Connections are encrypted, and organisations can conclude a data processing agreement. Details on hosting and service providers are in our privacy policy.",
       "category": "Security & Compliance",
@@ -40,7 +34,7 @@
     },
     {
       "question": "How long does it take to implement Donorfit for our organization?",
-      "answer": "Setup takes three steps: configure your cause settings, connect a payment gateway and add the donation box to your website. How long it takes depends mainly on your payment provider’s account verification and on how much existing data you migrate. Our team can help you plan the onboarding.",
+      "answer": "Setup takes three steps:\n1. Create your campaigns/causes.\n2. Connect a payment gateway.\n3. Add the donation form links to your website.",
       "category": "Implementation",
       "categoryKey": "implementation"
     },
@@ -58,7 +52,7 @@
     },
     {
       "question": "How does Donorfit pricing work?",
-      "answer": "Donorfit is free to use. There is no platform fee and there are no transaction fees for your organisation, so it receives the full amount of each donation. Donors can optionally support Donorfit with a contribution at checkout. Optional add-ons such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription are purchased separately – see our Pricing page or contact our team for details.",
+      "answer": "Donorfit is free to use. There is no platform fee and there are no transaction fees for your organisation so you receive the full amount of each donation.",
       "category": "Pricing",
       "categoryKey": "pricing",
       "link": {
@@ -83,14 +77,14 @@
       "categoryKey": "pricing"
     },
     {
-      "question": "Does Donorfit deduct fees from donations?",
-      "answer": "No. Donorfit does not deduct platform or payment processing fees from the amount intended for your organisation.",
+      "question": "How does Donorfit sustain this model?",
+      "answer": "Donors can add an optional contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. Donorfit also offers optional paid add-on modules, such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription.",
       "category": "Pricing",
       "categoryKey": "pricing"
     },
     {
-      "question": "How does Donorfit sustain this model?",
-      "answer": "Donors can add an optional contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. It is never preselected, and declining it does not affect the donation. Donorfit also offers optional paid add-on modules, such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription.",
+      "question": "What happens when a donor does not cover the fees?",
+      "answer": "If a donor chooses not to cover the fees, Donorfit pays the payment provider’s fee itself. Your organisation still receives 100% of the donation.",
       "category": "Pricing",
       "categoryKey": "pricing"
     },
@@ -112,7 +106,7 @@
     },
     {
       "question": "Does Donorfit support recurring donations?",
-      "answer": "Yes. Donorfit supports monthly and annual giving with automated collection, where your setup and payment provider support recurring payments. GoCardless lists recurring direct debit payments on its Donorfit integration page; for other providers, please confirm availability for your account with our team.",
+      "answer": "Yes. Donorfit supports giving in all recurring cycles (e.g. monthly, annually, half-yearly) with automated collection, where your setup and payment provider support recurring payments.",
       "category": "Payments & Banking",
       "categoryKey": "payments",
       "link": {

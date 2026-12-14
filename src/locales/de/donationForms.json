@@ -1,0 +1,284 @@
+{
+  "hero": {
+    "badge": "Spendenformulare",
+    "titleLead": "Spendenformulare, die Besucher:innen",
+    "titleHighlight": "zu Spender:innen machen.",
+    "body": "Wählen Sie für jedes Anliegen ein fertiges Formular, passen Sie es in wenigen Minuten an Ihre Marke an und teilen Sie es überall. Schnell, mobilfreundlich und mit den Zahlungsarten, die Ihre Unterstützer:innen bereits nutzen.",
+    "signup": "Erstes Formular kostenlos erstellen",
+    "demo": "Demo vereinbaren",
+    "highlightsLabel": "In jedem Formular enthalten",
+    "highlights": [
+      {
+        "title": "Unbegrenzte Formulare",
+        "text": "Für jedes Anliegen, jede Kampagne und jedes Event, ohne Limit.",
+        "wide": true
+      },
+      {
+        "title": "Konfigurierbare Checkout-Felder",
+        "text": "Fragen Sie nur, was Sie brauchen."
+      },
+      {
+        "title": "Mehrere Zahlungsanbieter",
+        "text": "Stripe, PayPal, Mollie und mehr."
+      },
+      {
+        "title": "Mehrsprachig",
+        "text": "Spender:innen geben in ihrer Sprache."
+      },
+      {
+        "title": "Anpassbare Erfolgsseite",
+        "text": "Danken Sie jeder Spende auf Ihre Art."
+      },
+      {
+        "title": "Design frei anpassbar",
+        "text": "Jedes Formular in Ihrem Look.",
+        "tags": [
+          "UI",
+          "Schriften",
+          "Layouts",
+          "CSS",
+          "Farben"
+        ]
+      }
+    ],
+    "journey": {
+      "scrollLabel": "Vorschau des Formulars, scrollbar",
+      "scrollHint": "Scrollen, um das ganze Formular zu sehen"
+    }
+  },
+  "layouts": {
+    "eyebrow": "Formular-Layouts",
+    "title": "Unbegrenzte Layouts für jedes Anliegen und jede Kampagne",
+    "body": "Jedes Layout ist voll anpassbar und mobilfreundlich – Spender:innen geben bequem auf jedem Bildschirm.",
+    "badges": {
+      "custom": "Voll anpassbar",
+      "mobile": "Mobilfreundlich"
+    },
+    "multi": {
+      "name": "Mehrere Zwecke",
+      "tagline": "Spender:innen unterstützen mehrere Zwecke mit einer einzigen Spende.",
+      "variants": [
+        "Für mehrere Zwecke auf einmal spenden",
+        "Mehrere Zwecke mit Spendenwarenkorb, Bildern und nach Kategorien gruppierten Zwecken"
+      ],
+      "details": [
+        [
+          {
+            "title": "Mehrere Zwecke, eine Zahlung",
+            "text": "Spender unterstützen alle ihre Zwecke in einem einzigen Checkout, so werden mehr Spenden abgeschlossen."
+          },
+          {
+            "title": "Alle Zwecke auf einer Seite",
+            "text": "Jeder Zweck auf einen Blick, ohne zusätzliche Klicks."
+          },
+          {
+            "title": "Schnellster Weg zur Spende",
+            "text": "Auswahl und Zahlung auf einem Bildschirm: Spender sind in wenigen Momenten fertig."
+          },
+          {
+            "title": "Größere Spenden",
+            "text": "Zwecke nebeneinander ermutigen Spender, noch einen weiteren hinzuzufügen."
+          }
+        ],
+        [
+          {
+            "title": "Zwecke nach Kategorien",
+            "text": "Ordnen Sie Ihre Zwecke in Kategorien, damit Spender schnell finden, was ihnen wichtig ist."
+          },
+          {
+            "title": "Ein Bild für jeden Zweck",
+            "text": "Laden Sie für jeden Zweck ein Foto hoch und zeigen Sie die Wirkung hinter jedem Aufruf."
+          },
+          {
+            "title": "Spendenwarenkorb",
+            "text": "Spender fügen Zwecke beim Stöbern hinzu oder überspringen sie und zahlen alles auf einmal."
+          },
+          {
+            "title": "Vollständige Spenderdaten",
+            "text": "Ein ausführlicher Checkout erfasst alle Angaben, die Sie über jeden Spender brauchen."
+          }
+        ]
+      ]
+    },
+    "single": {
+      "name": "Einzelkampagne",
+      "tagline": "Bündeln Sie alle Unterstützer:innen auf einen Zweck – mit einem klaren, inspirierenden Formular.",
+      "variants": [
+        "Ein Spendenformular für einen einzelnen Zweck",
+        "Mehrere vorgegebene Beträge für einen Zweck"
+      ],
+      "notes": [
+        [
+          {
+            "title": "Spenden nach Menge",
+            "text": "Spender wählen die Anzahl der Einheiten, die Summe aktualisiert sich sofort."
+          },
+          {
+            "title": "Einmalig oder regelmäßig",
+            "text": "Bieten Sie die Spendenrhythmen an, die zu Ihrer Kampagne passen."
+          },
+          {
+            "title": "Ihr Branding",
+            "text": "Ihr Logo, Ihr Name und Ihre Farben auf jedem Formular."
+          },
+          {
+            "title": "Zahlungsart nach Wahl",
+            "text": "PayPal, Karte, Link und mehr als Ein-Klick-Buttons."
+          },
+          {
+            "title": "Kurzes Spenderformular",
+            "text": "Fragen Sie nur ab, was Sie brauchen, etwa Name, E-Mail und Telefon."
+          },
+          {
+            "title": "Gebühren übernehmen",
+            "text": "Ein optionaler Schalter lässt Spender die Transaktionskosten tragen."
+          }
+        ],
+        []
+      ],
+      "details": [
+        [
+          {
+            "title": "Ein klares Ziel",
+            "text": "Alle Unterstützer konzentrieren sich auf einen Zweck, ohne Ablenkung."
+          },
+          {
+            "title": "Wenige Schritte zur Spende",
+            "text": "Betrag, Angaben und Zahlung in einem kurzen Formular."
+          },
+          {
+            "title": "Gemacht für Aufrufe",
+            "text": "Ideal für Nothilfe-Aufrufe, Kampagnen und Veranstaltungen."
+          },
+          {
+            "title": "Einfach zu teilen",
+            "text": "Teilen Sie das Formular per Link, QR-Code oder auf Ihrer eigenen Website."
+          }
+        ],
+        [
+          {
+            "title": "Vorgegebene Beträge",
+            "text": "Vorgeschlagene Beträge lassen Spender mit einem Klick wählen."
+          },
+          {
+            "title": "Freier Betrag mit „Andere“",
+            "text": "Spender können weiterhin einen eigenen Betrag eingeben."
+          },
+          {
+            "title": "Klare Spendenübersicht",
+            "text": "Gewählter Betrag und Rhythmus bleiben vor dem Checkout sichtbar."
+          },
+          {
+            "title": "Größere Spenden lenken",
+            "text": "Legen Sie die Beträge so fest, dass Spender die Summen wählen, die Sie brauchen."
+          }
+        ]
+      ]
+    },
+    "stepsLabel": "Spendenablauf",
+    "steps": {
+      "select": "Zweckauswahl",
+      "amount": "Betrag wählen",
+      "checkout": "Checkout",
+      "success": "Erfolgsseite"
+    },
+    "variantsLabel": "Formularvarianten"
+  },
+  "steps": {
+    "eyebrow": "So funktioniert’s",
+    "title": "In drei einfachen Schritten live",
+    "items": [
+      {
+        "title": "Formular wählen",
+        "text": "Starten Sie mit dem Formulartyp, der zu Ihrem Anliegen passt."
+      },
+      {
+        "title": "Anpassen",
+        "text": "Fügen Sie Farben, Logo, Beträge und Zahlungsarten hinzu."
+      },
+      {
+        "title": "Teilen und sammeln",
+        "text": "Einbetten, verlinken oder als QR-Code drucken – und Spenden empfangen."
+      }
+    ]
+  },
+  "customise": {
+    "eyebrow": "Voll anpassbar",
+    "title": "Jedes Formular in Ihrem Look",
+    "body": "Probieren Sie es aus: Wählen Sie eine Farbe und einen Spendenrhythmus und sehen Sie, wie sich das Formular verändert. Ihre echten Formulare funktionieren genauso.",
+    "colourLabel": "Markenfarbe",
+    "frequencyLabel": "Spendenrhythmus",
+    "colours": {
+      "teal": "Petrol",
+      "navy": "Marine",
+      "coral": "Koralle",
+      "violet": "Violett"
+    },
+    "oneTime": "Einmalig",
+    "monthly": "Monatlich",
+    "preview": {
+      "organisation": "Ihre Organisation",
+      "campaign": "Sauberes Wasser für 200 Familien",
+      "other": "Anderer Betrag",
+      "donate": "{{amount}} spenden",
+      "donateMonthly": "{{amount}} monatlich spenden",
+      "secure": "Sichere Zahlung",
+      "impact": "{{amount}} versorgt eine Familie mit sauberem Wasser",
+      "label": "Interaktives Beispiel eines anpassbaren Donorfit-Spendenformulars"
+    },
+    "options": [
+      {
+        "title": "Ihre Marke",
+        "text": "Farben, Logo, Schriften und Bilder passend zu Ihrer Website."
+      },
+      {
+        "title": "Wirkungsbeträge",
+        "text": "Vorgegebene Beträge, die zeigen, was jede Spende bewirkt."
+      },
+      {
+        "title": "Einmalig oder regelmäßig",
+        "text": "Spender:innen wählen, wie oft sie geben."
+      },
+      {
+        "title": "Sprachen und Währungen",
+        "text": "5 Sprachen und 39 Währungen für internationale Unterstützer:innen."
+      },
+      {
+        "title": "Automatische Bestätigungen",
+        "text": "Zuwendungs­bestätigungen werden versendet und beim Datensatz gespeichert."
+      },
+      {
+        "title": "Ihre eigene Domain",
+        "text": "Formulare unter einer Webadresse, die Ihre Unterstützer:innen kennen."
+      }
+    ]
+  },
+  "share": {
+    "eyebrow": "Überall teilen",
+    "title": "Ihr Formular dort, wo Ihre Unterstützer:innen sind",
+    "items": {
+      "embed": {
+        "title": "Auf der Website einbetten",
+        "text": "Binden Sie das Formular in WordPress, Webflow, Squarespace oder jede eigene Website ein."
+      },
+      "page": {
+        "title": "Gehostete Spendenseite",
+        "text": "Eine fertige Seite unter Ihrer eigenen Domain – ideal für Links in E-Mails und sozialen Medien."
+      },
+      "qr": {
+        "title": "QR-Code",
+        "text": "Erstellen Sie QR-Codes für Spendenboxen, Flyer, Plakate und Veranstaltungen."
+      },
+      "link": {
+        "title": "Teilbarer Link",
+        "text": "Versenden Sie einen Link per E-Mail, WhatsApp oder SMS – gespendet ist in Sekunden."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ihre nächste Spende ist nur ein Formular entfernt.",
+    "body": "Erstellen Sie Ihr erstes Spendenformular kostenlos und erleben Sie, wie schnell Unterstützer:innen spenden, wenn sich alles richtig anfühlt.",
+    "signup": "Erstes Formular kostenlos erstellen",
+    "demo": "Demo vereinbaren"
+  }
+}

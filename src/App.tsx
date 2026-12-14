@@ -32,6 +32,7 @@ const CaseStudiesPage = React.lazy(() => import('./pages/CaseStudiesPage.tsx'));
 const FAQsPage = React.lazy(() => import('./pages/FAQsPage.tsx'));
 const PartnersPage = React.lazy(() => import('./pages/PartnersPage.tsx'));
 const IntegrationsPage = React.lazy(() => import('./pages/IntegrationsPage.tsx'));
+const DonationFormsPage = React.lazy(() => import('./pages/DonationFormsPage.tsx'));
 const IntegrationDetailPage = React.lazy(() => import('./pages/IntegrationDetailPage.tsx'));
 const PricingPage = React.lazy(() => import('./pages/PricingPage.tsx'));
 const PaymentGatewaysPage = React.lazy(() => import('./pages/PaymentGatewaysPage.tsx'));
@@ -85,6 +86,7 @@ function AppContent() {
     if (currentRoute === '/contact') return <ContactPage />;
     if (currentRoute === '/security') return <SecurityPage />;
     if (currentRoute === '/partners') return <PartnersPage />;
+    if (currentRoute === '/donation-forms') return <DonationFormsPage />;
     if (currentRoute === '/integrations') return <IntegrationsPage />;
     if (currentRoute.startsWith('/integrations/')) return <IntegrationDetailPage key={currentRoute} id={currentRoute.slice('/integrations/'.length).replace(/\/$/, '')} />;
     if (currentRoute === '/pricing') return <PricingPage />;

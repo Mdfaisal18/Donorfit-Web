@@ -9,6 +9,7 @@ export type PageRoute =
   | '/qurbani'
   | '/school-management'
   | '/donations'
+  | '/donation-forms'
   | '/recurring-giving'
   | '/recurring-management'
   | '/donor-management'

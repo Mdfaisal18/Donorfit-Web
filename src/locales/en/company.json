@@ -643,6 +643,7 @@
     "contact": {
       "title": "Security Inquiries & Vulnerability Disclosure",
       "text": "If your security or compliance team requires a custom security questionnaire, DPA review, or wishes to report a potential vulnerability, contact our dedicated security team directly:",
+      "email": "security@donorfit.com",
       "pgp": "We reply to every security report",
       "button": "Contact Compliance Desk"
     }

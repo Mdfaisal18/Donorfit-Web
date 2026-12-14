@@ -26,6 +26,14 @@ const placeholders = (s) => (typeof s === 'string' ? [...s.matchAll(/\{\{\s*(\w+
  */
 const INTENTIONAL_VARIANTS = {};
 
+/**
+ * List entries that exist in only one language on purpose (e.g. Bacs Direct Debit is listed for GoCardless on the
+ * English integrations page only), so a shorter list in the other language is not reported as missing.
+ */
+const LANGUAGE_ONLY = {
+  'integrations.json': /^pages\.gocardless\.offered\[\d+\]$/,
+};
+
 let problems = 0;
 const report = (msg) => {
   problems++;
@@ -53,7 +61,7 @@ for (const file of [...files].sort()) {
   const lines = [];
   const log = (m) => lines.push(m);
   for (const k of Object.keys(data.en)) {
-    if (!(k in data.de)) log(`de missing key: ${k}`);
+    if (!(k in data.de)) { if (!LANGUAGE_ONLY[file]?.test(k)) log(`de missing key: ${k}`); }
     else if (placeholders(data.en[k]) !== placeholders(data.de[k]) && !INTENTIONAL_VARIANTS[file]?.test(k)) log(`placeholder mismatch: ${k}`);
   }
   for (const k of Object.keys(data.de)) if (!(k in data.en)) log(`de has extra key: ${k}`);
