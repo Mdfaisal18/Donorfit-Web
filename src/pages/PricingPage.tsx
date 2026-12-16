@@ -65,8 +65,8 @@ interface AddOn {
 
 /** Optional add-ons: none is included in the base plan (client brief, 2026-11-17). */
 const ADD_ONS: AddOn[] = [
-  { key: 'membership', icon: IdCard, href: '/membership' },
   { key: 'sponsorship', icon: HandHeart, href: '/sponsorship' },
+  { key: 'membership', icon: IdCard, href: '/membership' },
   { key: 'moneypool', icon: PiggyBank, href: '/money-pool' },
   { key: 'water', icon: Droplets, href: '/water-for-all' },
   { key: 'qurbani', icon: Moon, href: '/qurbani' },

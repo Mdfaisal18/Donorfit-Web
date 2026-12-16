@@ -28,6 +28,7 @@ import {
   Megaphone,
   MonitorSmartphone,
   Palette,
+  Plus,
   PartyPopper,
   PiggyBank,
   QrCode,
@@ -63,6 +64,21 @@ const SWATCHES = [
 ] as const;
 
 const PREVIEW_AMOUNTS = [10, 25, 50, 100];
+
+const HEX_RE = /^#[0-9a-f]{6}$/i;
+const hexToRgb = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+/** Relative luminance (WCAG) of a #rrggbb colour, 0 (black) to 1 (white). */
+function luminance(hex: string) {
+  const [r, g, b] = hexToRgb(hex).map((v) => {
+    const c = v / 255;
+    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+/** Darken a #rrggbb colour by mixing it with black (amount 0..1). */
+function shade(hex: string, amount: number) {
+  return '#' + hexToRgb(hex).map((v) => Math.round(v * (1 - amount)).toString(16).padStart(2, '0')).join('');
+}
 
 const OPTION_ICONS: LucideIcon[] = [Palette, Sparkles, Repeat, Languages, FileCheck2, Globe2];
 
@@ -588,10 +604,23 @@ function Customise() {
   const t = useT('donationForms');
   const tx = useTx('donationForms');
   const { eur } = useFormat();
-  const [colour, setColour] = useState<(typeof SWATCHES)[number]['key']>('teal');
+  const [colour, setColour] = useState<(typeof SWATCHES)[number]['key'] | 'custom'>('teal');
+  const [customHex, setCustomHex] = useState('#f59e0b');
+  const [hexDraft, setHexDraft] = useState<string>(SWATCHES[0].hex);
   const [monthly, setMonthly] = useState(false);
   const [amount, setAmount] = useState(25);
-  const accent = SWATCHES.find((s) => s.key === colour)!.hex;
+  const accent = colour === 'custom' ? customHex : SWATCHES.find((s) => s.key === colour)!.hex;
+  // Keep text readable whatever colour is picked: dark text on light colours, a darker tone for text on white.
+  const light = luminance(accent) > 0.45;
+  const onAccent = light ? '#001840' : '#ffffff';
+  const accentInk = luminance(accent) > 0.25 ? shade(accent, 0.45) : accent;
+  const pickCustom = (hex: string) => {
+    setHexDraft(hex);
+    if (HEX_RE.test(hex)) {
+      setCustomHex(hex.toLowerCase());
+      setColour('custom');
+    }
+  };
   const options = tx<{ title: string; text: string }[]>('customise.options') ?? [];
 
   return (
@@ -612,7 +641,10 @@ function Customise() {
                     aria-pressed={colour === s.key}
                     aria-label={t(`customise.colours.${s.key}`)}
                     title={t(`customise.colours.${s.key}`)}
-                    onClick={() => setColour(s.key)}
+                    onClick={() => {
+                      setColour(s.key);
+                      setHexDraft(s.hex);
+                    }}
                     style={{ backgroundColor: s.hex }}
                     className={`h-10 w-10 rounded-full transition-transform hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 motion-reduce:transition-none ${
                       colour === s.key ? 'ring-4 ring-offset-2 ring-neutral-300' : ''
@@ -621,7 +653,51 @@ function Customise() {
                     {colour === s.key && <Check className="mx-auto h-5 w-5 text-white" aria-hidden="true" />}
                   </button>
                 ))}
+                {/* any colour: native colour picker behind a rainbow swatch */}
+                <label
+                  title={t('customise.colours.custom')}
+                  className={`relative flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[conic-gradient(from_0deg,#ef4444,#f59e0b,#eab308,#22c55e,#06b6d4,#3b82f6,#8b5cf6,#ec4899,#ef4444)] transition-transform hover:scale-110 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-brand-600 motion-reduce:transition-none ${
+                    colour === 'custom' ? 'ring-4 ring-offset-2 ring-neutral-300' : ''
+                  }`}
+                >
+                  <input
+                    type="color"
+                    value={customHex}
+                    aria-label={t('customise.colours.custom')}
+                    onClick={() => {
+                      setColour('custom');
+                      setHexDraft(customHex);
+                    }}
+                    onChange={(e) => pickCustom(e.target.value)}
+                    className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none flex h-6 w-6 items-center justify-center rounded-full ring-2 ring-white"
+                    style={{ backgroundColor: colour === 'custom' ? customHex : '#ffffff' }}
+                  >
+                    {colour === 'custom' ? (
+                      <Check className="h-3.5 w-3.5" style={{ color: luminance(customHex) > 0.45 ? '#001840' : '#ffffff' }} />
+                    ) : (
+                      <Plus className="h-3.5 w-3.5 text-neutral-700" />
+                    )}
+                  </span>
+                </label>
               </div>
+              <label className="mt-3 flex w-fit items-center gap-2 rounded-lg bg-soft px-2.5 py-1.5 ring-1 ring-neutral-200 focus-within:ring-brand-500">
+                <span aria-hidden="true" className="h-4 w-4 rounded-full ring-1 ring-black/10" style={{ backgroundColor: accent }} />
+                <span className="text-xs font-semibold text-neutral-500">{t('customise.hexLabel')}</span>
+                <input
+                  type="text"
+                  inputMode="text"
+                  spellCheck={false}
+                  maxLength={7}
+                  value={hexDraft}
+                  onBlur={() => setHexDraft(accent)}
+                  onChange={(e) => pickCustom(e.target.value.startsWith('#') ? e.target.value : `#${e.target.value}`)}
+                  className="w-[4.5rem] bg-transparent font-mono text-xs font-semibold uppercase text-navy-950 outline-none"
+                />
+              </label>
             </fieldset>
             <fieldset>
               <legend className="text-sm font-bold text-navy-950">{t('customise.frequencyLabel')}</legend>
@@ -673,11 +749,11 @@ function Customise() {
                 <path d="M0 80 C 80 40, 140 110, 220 70 S 360 30, 400 60 L400 112 L0 112 Z" fill="white" fillOpacity="0.4" />
               </svg>
               <div className="relative flex h-full items-end gap-3">
-                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/95 shadow-md" style={{ color: accent }}>
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white/95 shadow-md" style={{ color: accentInk }}>
                   <Droplets className="h-5 w-5" aria-hidden="true" />
                 </span>
-                <div className="text-white">
-                  <p className="text-[11px] font-medium text-white/80">{t('customise.preview.organisation')}</p>
+                <div style={{ color: onAccent }}>
+                  <p className="text-[11px] font-medium opacity-80">{t('customise.preview.organisation')}</p>
                   <p className="text-base font-bold">{t('customise.preview.campaign')}</p>
                 </div>
               </div>
@@ -702,21 +778,21 @@ function Customise() {
                       onClick={() => setAmount(a)}
                       aria-pressed={on}
                       className="rounded-xl border py-2.5 text-center text-sm font-bold tabular-nums transition-all focus-visible:outline-2 focus-visible:outline-brand-600"
-                      style={on ? { borderColor: accent, color: accent, backgroundColor: `${accent}14`, boxShadow: `0 0 0 3px ${accent}26` } : { borderColor: '#e5e5e5', color: '#404040' }}
+                      style={on ? { borderColor: accent, color: accentInk, backgroundColor: `${accent}14`, boxShadow: `0 0 0 3px ${accent}26` } : { borderColor: '#e5e5e5', color: '#404040' }}
                     >
                       {eur(a)}
                     </button>
                   );
                 })}
               </div>
-              <p className="flex items-center gap-2 rounded-xl px-3 py-2 text-xs font-semibold" style={{ color: accent, backgroundColor: `${accent}12` }}>
+              <p className="flex items-center gap-2 rounded-xl px-3 py-2 text-xs font-semibold" style={{ color: accentInk, backgroundColor: `${accent}12` }}>
                 <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 {t('customise.preview.impact', { amount: eur(amount) })}
               </p>
 
               <span
-                className="flex w-full items-center justify-center rounded-xl py-3.5 text-sm font-bold text-white shadow-lg transition-colors duration-500"
-                style={{ backgroundColor: accent, boxShadow: `0 14px 30px -14px ${accent}` }}
+                className="flex w-full items-center justify-center rounded-xl py-3.5 text-sm font-bold shadow-lg transition-colors duration-500"
+                style={{ backgroundColor: accent, color: onAccent, boxShadow: `0 14px 30px -14px ${accent}` }}
               >
                 {monthly ? t('customise.preview.donateMonthly', { amount: eur(amount) }) : t('customise.preview.donate', { amount: eur(amount) })}
               </span>

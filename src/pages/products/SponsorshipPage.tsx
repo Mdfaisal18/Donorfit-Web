@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, GraduationCap, HeartHandshake, Users, LineChart, ShieldCheck } from 'lucide-react';
+import { HeartHandshake } from 'lucide-react';
 import { useFormat, useT } from '../../i18n/index.tsx';
 import {
   CONTAINER,
@@ -8,7 +8,6 @@ import {
   GetStartedButton,
   DemoButton,
   ProblemSolution,
-  Features,
   Steps,
   Benefits,
   Audiences,
@@ -20,12 +19,11 @@ import {
   useProductPhoto,
   useProductBadge,
 } from '../../components/product/ProductKit.tsx';
-import { SponsorshipPreview } from '../../components/product/ProductPreviews.tsx';
-import TestimonialSection from '../../components/social/TestimonialSection.tsx';
 
-import ContentPhoto from '../../components/ContentPhoto.tsx';
-import ZeroFeeHighlight from '../../components/fees/ZeroFeeHighlight.tsx';
-import { PaymentPartners } from '../../components/partners/PartnerLogos.tsx';
+import SponsorshipIllustration from '../../components/product/SponsorshipIllustration.tsx';
+import SponsorshipCaseStudy from '../../components/product/SponsorshipCaseStudy.tsx';
+import SponsorshipFlow from '../../components/product/SponsorshipFlow.tsx';
+import SponsorshipCustomers from '../../components/product/SponsorshipCustomers.tsx';
 export default function SponsorshipPage() {
   const p = useProductPage('sponsorship');
   const photo = useProductPhoto('sponsorship');
@@ -81,28 +79,23 @@ export default function SponsorshipPage() {
         <div className={CONTAINER}>
           <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
             <SectionTitle id="spo-intro" title={p.intro.title} sub={p.intro.body} />
-            <ContentPhoto photo="sponsorshipTutoring" />
+            <SponsorshipIllustration />
           </div>
           <ProblemSolution p={p} variant="split" />
         </div>
       </PSection>
 
-      <ZeroFeeHighlight id="spo-fees" addon="sponsorship" className="!pt-0" />
-      <PaymentPartners id="spo-payments" variant="compact" className="-mt-6 pb-16 sm:-mt-10 sm:pb-24" />
+      {/* Case study: before / after Donorfit */}
+      <SponsorshipCaseStudy className="!pt-0" />
 
-      {/* Features */}
-      <PSection tone="soft" labelledBy="spo-features">
-        <div className={CONTAINER}>
-          <SectionTitle id="spo-features" align="center" title={t('sections.sponsorship.featuresTitle')} />
-          <Features p={p} variant="grid" icons={[GraduationCap, BookOpen, HeartHandshake, Users, LineChart, ShieldCheck]} />
-        </div>
-      </PSection>
+      {/* Customer stories */}
+      <SponsorshipCustomers />
 
       {/* Preview + steps */}
       <PSection labelledBy="spo-preview">
         <div className={`${CONTAINER} grid items-start gap-14 lg:grid-cols-[1.5fr_1fr]`}>
           <div className="order-2 lg:order-1">
-            <SponsorshipPreview />
+            <SponsorshipFlow />
             <ExampleNote />
           </div>
           <div className="order-1 lg:order-2 lg:pt-6">
@@ -129,7 +122,6 @@ export default function SponsorshipPage() {
         </div>
       </PSection>
 
-      <TestimonialSection page="sponsorship" />
       <FAQ p={p} />
       <Related p={p} />
       <FinalCTA p={p} />

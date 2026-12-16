@@ -403,7 +403,7 @@
         },
         {
           "title": "Optional support for Donorfit",
-          "text": "At checkout, the donor can add a contribution, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. It is never preselected."
+          "text": "At checkout, the donor can add a contribution, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees."
         },
         {
           "title": "You receive the full {{amount}}",

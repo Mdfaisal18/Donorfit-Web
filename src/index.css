@@ -414,6 +414,30 @@ html:lang(de) :is(h1, h2, h3, h4, .hv-display, button, label, dt, dd, li, p) {
   to { opacity: 1; transform: none; }
 }
 
+/* Sponsorship illustration (SponsorshipIllustration.tsx). */
+@keyframes spoDash { to { stroke-dashoffset: -32; } }
+@keyframes spoBeat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(1); } 45% { transform: scale(1.1); } }
+@keyframes spoTwinkle { 0%, 100% { opacity: 0.25; transform: scale(0.7); } 50% { opacity: 1; transform: scale(1.1); } }
+@keyframes spoWrite { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-7deg) translate(-2px, 1px); } }
+.spo-dash { animation: spoDash 1.6s linear infinite; }
+@keyframes spoCoin { 0% { left: 0%; opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { left: 100%; opacity: 0; } }
+@keyframes spoFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes spoMonth { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+.spo-coin { left: 0; animation: spoCoin 2.1s linear infinite; }
+.spo-float { animation: spoFloat 4s ease-in-out infinite; }
+.spo-month { animation: spoMonth 1.6s ease-in-out infinite; }
+.spo-beat { animation: spoBeat 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.spo-twinkle { animation: spoTwinkle 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.spo-write { animation: spoWrite 0.9s ease-in-out infinite; transform-box: fill-box; transform-origin: 0% 100%; }
+.spo-static { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .spo-dash, .spo-beat, .spo-twinkle, .spo-write, .spo-float, .spo-month { animation: none; }
+  .spo-coin { animation: none; left: 50%; }
+  .spo-twinkle { opacity: 0.8; }
+  .spo-motion { display: none; }
+  .spo-static { display: inline; }
+}
+
 /* Donation forms hero: feature tiles rise in one after another. */
 @keyframes hlRise {
   from { opacity: 0; transform: translateY(14px) scale(0.98); }

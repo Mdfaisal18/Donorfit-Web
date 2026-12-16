@@ -207,12 +207,14 @@
     "title": "Jedes Formular in Ihrem Look",
     "body": "Probieren Sie es aus: Wählen Sie eine Farbe und einen Spendenrhythmus und sehen Sie, wie sich das Formular verändert. Ihre echten Formulare funktionieren genauso.",
     "colourLabel": "Markenfarbe",
+    "hexLabel": "Hex",
     "frequencyLabel": "Spendenrhythmus",
     "colours": {
       "teal": "Petrol",
       "navy": "Marine",
       "coral": "Koralle",
-      "violet": "Violett"
+      "violet": "Violett",
+      "custom": "Eigene Farbe wählen"
     },
     "oneTime": "Einmalig",
     "monthly": "Monatlich",

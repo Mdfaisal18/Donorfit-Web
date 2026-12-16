@@ -179,6 +179,13 @@
         "title": "Jede Patenschaft direkt mit der Person oder dem Projekt verknüpft",
         "body": "Donorfit Sponsorship verknüpft Pat:innen, Begünstigte und regelmäßige Beiträge in einem System. Ihr Team weiß jederzeit, wer wen unterstützt, was bezahlt wurde und welches Update als Nächstes fällig ist – und die Pat:innen sehen, was sie bewirken."
       },
+      "introArt": {
+        "label": "Illustration: Eine Pat:in unterstützt ein Schulkind beim Lernen",
+        "plan": "Monatliche Patenschaft",
+        "paid": "{{amount}} · Bezahlt",
+        "update": "Fortschrittsbericht geteilt",
+        "updateSub": "Schulbericht an die Pat:in gesendet"
+      },
       "problems": [
         {
           "problem": "Patenschaftszuordnungen, Zahlungen und Updates sind über verschiedene Tabellen verstreut.",
@@ -190,9 +197,142 @@
         },
         {
           "problem": "Fortschritts­berichte für Pat:innen kosten Wochen an Handarbeit.",
-          "solution": "Versenden Sie Lernerfolge, Fortschritts­berichte und Dankesnachrichten über ein sicheres Patenportal."
+          "solution": "Berichte und Statistiken zu jeder Patenschaft, mit der vollständigen Historie aller Zahlungen und Beiträge, sind mit wenigen Klicks bereit."
+        },
+        {
+          "problem": "Pat:innen sehen nicht auf einen Blick, was sie über die Jahre gegeben haben.",
+          "solution": "Pat:innen sehen die vollständige Historie ihrer Beiträge jederzeit in ihrem eigenen Portal."
+        },
+        {
+          "problem": "Pat:innen müssen Ihr Team nach Zuwendungs­bestätigungen und Zahlungsnachweisen fragen.",
+          "solution": "Pat:innen laden ihre Zuwendungs­bestätigungen für das laufende und vergangene Jahre selbst herunter."
         }
       ],
+      "caseStudy": {
+        "eyebrow": "Vorher und nachher",
+        "title": "Ein Patenschaftsprogramm vor und nach Donorfit",
+        "body": "Von verlorenen Daten zur vollständigen Historie: So verändert sich Ihre Arbeit, wenn Pat:innen, Kinder und Zahlungen an einem Ort verwaltet werden.",
+        "caption": "Vergleich eines Patenschaftsprogramms vor und nach Donorfit",
+        "topicLabel": "Bereich",
+        "before": "Vor Donorfit",
+        "after": "Mit Donorfit",
+        "rows": [
+          {
+            "topic": "Patenschaftshistorie",
+            "before": {
+              "title": "Keine vollständige Historie.",
+              "text": "Wechselte ein Kind die Pat:in oder hörte eine Pat:in auf zu spenden, gingen alte Daten verloren oder wurden überschrieben."
+            },
+            "after": {
+              "title": "Vollständige Historie, nichts geht verloren.",
+              "text": "Jedes Kind und jede Pat:in hat einen Datensatz mit allen Zahlungen, Updates und Patenwechseln von Anfang an."
+            }
+          },
+          {
+            "topic": "Ausgebliebene Zahlungen",
+            "before": {
+              "title": "Ausgebliebene Zahlungen blieben unbemerkt.",
+              "text": "Sie fielen erst Wochen oder Monate später beim Abgleich der Kontoauszüge auf."
+            },
+            "after": {
+              "title": "Ausgebliebene Zahlungen sofort erkannt.",
+              "text": "Die monatliche Übersicht zeigt, welche Patenschaften im Rückstand sind, fehlgeschlagene Zahlungen werden automatisch erneut eingezogen und Pat:innen werden vor Ablauf ihrer Karte erinnert."
+            }
+          },
+          {
+            "topic": "Updates für Pat:innen",
+            "before": {
+              "title": "Updates hingen an einzelnen Mitarbeitenden.",
+              "text": "Berichte und Fotos wurden von Hand verschickt, und wenn jemand das Team verließ, gingen die Beziehungen zu den Pat:innen mit."
+            },
+            "after": {
+              "title": "Updates hängen nicht mehr an einer Person.",
+              "text": "Berichte und Meilensteine gehen über das Patenportal sowie per E-Mail, WhatsApp oder SMS raus, und jedes Update wird im Datensatz der Pat:in gespeichert."
+            }
+          },
+          {
+            "topic": "Mehrfach-Patenschaften",
+            "before": {
+              "title": "Mehrfach-Patenschaften waren unübersichtlich.",
+              "text": "Teilten sich mehrere Pat:innen ein Kind, war nicht nachvollziehbar, wer was bezahlt hatte."
+            },
+            "after": {
+              "title": "Mehrfach-Patenschaften sind klar.",
+              "text": "Einzel-, Mehrfach- und Pool-Patenschaften zeigen jeweils genau, was jede Pat:in bezahlt hat und wofür es verwendet wurde."
+            }
+          },
+          {
+            "topic": "Daten der Kinder",
+            "before": {
+              "title": "Die Daten der Kinder waren nicht geschützt.",
+              "text": "Wohnorte und Familiendetails lagen in geteilten Tabellen, die jede:r öffnen konnte."
+            },
+            "after": {
+              "title": "Die Daten der Kinder sind geschützt.",
+              "text": "Nur berechtigte Mitarbeitende sehen sensible Angaben, jedes Profil hat Einwilligungs- und Datenschutzeinstellungen, und jede Änderung wird in einem Prüfprotokoll festgehalten."
+            }
+          }
+        ]
+      },
+      "customers": {
+        "eyebrow": "Kundenbeispiele",
+        "title": "Patenschaftsprogramme, die mit Donorfit laufen",
+        "body": "Drei Organisationen, die ihre Waisen- und Kinderpatenschaften mit Donorfit Sponsorship verwalten.",
+        "programmeLabel": "Patenschaftsprogramm",
+        "items": [
+          {
+            "logo": "tuisa-hilft",
+            "name": "Tuisa hilft-Stiftung",
+            "location": "Gelsenkirchen, Deutschland",
+            "url": "https://tuisa.de/",
+            "programme": "Kinderpatenschaften in Somalia, Marokko und Togo",
+            "facts": [
+              "35 € im Monat pro Kind in Somalia: 25 € für Essen, 5 € für Kleidung und 5 € für Schulkosten",
+              "Waisen und Kinder aus armen Familien im Alter von 4 bis 18 Jahren",
+              "Pat:innen erhalten regelmäßige Projekt-Updates und am Ende jedes Schuljahres einen Bericht über ihr Patenkind"
+            ],
+            "benefits": [
+              "Jede Zahlung von 35 € wird dem richtigen Kind zugeordnet, damit Essen, Kleidung und Schulkosten immer gedeckt sind",
+              "Kinder in Somalia, Marokko und Togo werden an einem Ort verwaltet, Alter und Status sind immer aktuell",
+              "Schuljahresberichte und Projekt-Updates erreichen jede:n Pat:in über das sichere Patenportal"
+            ]
+          },
+          {
+            "logo": "umut-ev",
+            "name": "UMUT e.V.",
+            "location": "Nürnberg, Deutschland",
+            "url": "https://www.umutev.de/",
+            "programme": "Waisenpatenschaften in sechs afrikanischen Ländern",
+            "facts": [
+              "50 € im Monat pro Waise, Mindestlaufzeit 12 Monate",
+              "Patenkinder in Niger, Kenia, der Elfenbeinküste, Togo, Burkina Faso und dem Tschad",
+              "Pat:innen erhalten Aufenthaltsort, Alter und Familiensituation des Kindes sowie ein Foto"
+            ],
+            "benefits": [
+              "Monatliche Zahlungen werden automatisch eingezogen, ausgebliebene Zahlungen werden sofort markiert",
+              "Startdatum und Mindestlaufzeit jeder Patenschaft sind hinterlegt, damit keine Verlängerung übersehen wird",
+              "Kinder in sechs Ländern lassen sich nach Land filtern und auswerten, Profile und Fotos werden sicher mit Pat:innen geteilt"
+            ]
+          },
+          {
+            "logo": "teebah-foundation",
+            "name": "Teebah Foundation",
+            "location": "Ilford, Vereinigtes Königreich",
+            "url": "https://www.teebahfoundation.org/",
+            "programme": "Waisenpatenschaften in Bangladesch, Sri Lanka und Pakistan",
+            "facts": [
+              "35 £ im Monat oder 420 £ im Jahr pro Waise",
+              "Deckt Essen, Unterkunft, Kleidung, Medikamente, Gesundheitsversorgung und Bildung ab"
+            ],
+            "benefits": [
+              "Monats- und Jahrespatenschaften laufen nebeneinander, wiederkehrende Zahlungen werden automatisch eingezogen",
+              "Pat:innen sehen im Patenportal ihre vollständige Spendenhistorie und laden ihre Belege herunter",
+              "Berichte nach Land zeigen auf einen Blick, wie viele Waisen eine Patenschaft haben und wie viele noch warten"
+            ]
+          }
+        ],
+        "benefitsLabel": "So hilft Donorfit"
+      },
       "features": [
         {
           "title": "Bildungs­patenschaften",
@@ -221,16 +361,20 @@
       ],
       "steps": [
         {
-          "title": "Profile für Begünstigte oder Programme anlegen",
-          "description": "Fügen Sie Schüler:innen, Begünstigte oder Projekte mit Einwilligungs- und Datenschutzeinstellungen hinzu."
+          "title": "Kinder Projekten zuordnen",
+          "description": "Profile für Waisen und Schulkinder anlegen und dem passenden Projekt zuordnen."
         },
         {
-          "title": "Pat:innen wählen aus und sagen zu",
-          "description": "Pat:innen wählen, wen oder was sie unterstützen, und richten eine Zahlung per SEPA oder Karte ein."
+          "title": "Pat:innen wählen und sagen zu",
+          "description": "Pat:innen wählen ein Kind oder Projekt und starten eine monatliche Zusage per SEPA oder Karte."
         },
         {
-          "title": "Fortschritte teilen, Unterstützung sichern",
-          "description": "Versenden Sie Updates und Meilensteine, während die Beiträge automatisch weiterlaufen."
+          "title": "Jeden Monat kommt Hilfe an",
+          "description": "Beiträge werden automatisch eingezogen, damit jedes Kind verlässlich unterstützt wird."
+        },
+        {
+          "title": "Pat:innen bleiben informiert",
+          "description": "Automatische Updates, Erinnerungen und Belege halten alle Pat:innen auf dem Laufenden."
         }
       ],
       "benefits": [
@@ -302,6 +446,21 @@
       "cta": {
         "title": "Eine klare Verbindung für alle Pat:innen",
         "body": "Legen Sie Ihre ersten Begünstigten an – Pat:innen können in wenigen Minuten zusagen."
+      },
+      "flowArt": {
+        "label": "Illustration: Pat:innen sind mit Kindern in einem Waisenprojekt verbunden, mit monatlichen Beiträgen und einem Update an einen Paten",
+        "payTitle": "Monatliche Beiträge",
+        "payAmount": "{{amount}} pro Kind, jeden Monat",
+        "payStatus": "Automatisch eingezogen",
+        "sponsorsLabel": "Pat:innen",
+        "project": "Waisenhilfe · Somalia",
+        "projectMeta": "{{count}} Kinder",
+        "child": "{{name}}, {{age}}",
+        "grade": "{{grade}}. Klasse",
+        "sponsored": "Vermittelt",
+        "coSponsors": "Co-Pat:innen ({{count}})",
+        "notifyTitle": "Update an Marc L. gesendet",
+        "notifyText": "Yusufs Schulbericht ist jetzt im Patenportal verfügbar."
       }
     },
     "water-well": {
@@ -869,8 +1028,8 @@
     },
     "sponsorship": {
       "featuresTitle": "Patenschaften für Bildung, Einzelpersonen und Gemeinschaften",
-      "previewTitle": "Jeder Beitrag, Monat für Monat",
-      "previewSub": "Sehen Sie die Zusage jeder Patenschaft direkt neben den unterstützten Schüler:innen oder Projekten.",
+      "previewTitle": "Patenschaften, die dauerhaft wirken",
+      "previewSub": "Vier einfache Schritte verbinden jedes Kind mit einer Patin oder einem Paten und halten die Unterstützung Monat für Monat am Laufen.",
       "benefitsTitle": "Warum gemeinnützige Organisationen Donorfit Sponsorship wählen",
       "hero": {
         "sponsor": "Pat:in",

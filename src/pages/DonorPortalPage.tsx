@@ -23,7 +23,6 @@ import {
   DonorSubscriptionPreview,
   DonorProfilePreview,
 } from '../components/product/ProductPreviews.tsx';
-import CustomerLogoSection from '../components/social/CustomerLogoSection.tsx';
 import TestimonialSection from '../components/social/TestimonialSection.tsx';
 import { DONOR_PORTAL_URL, NEW_TAB } from '../data/links.ts';
 import type { ProductPageContent } from '../data/productPages.ts';
@@ -130,8 +129,6 @@ export default function DonorPortalPage() {
           ))}
         </ul>
       </PSection>
-
-      <CustomerLogoSection id="dp-customers" compact />
 
       {/* Features with previews */}
       <PSection tone="soft" labelledBy="dp-features">

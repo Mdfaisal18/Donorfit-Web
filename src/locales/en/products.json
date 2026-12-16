@@ -179,6 +179,13 @@
         "title": "Every sponsor linked to the person or project they support",
         "body": "Donorfit Sponsorship keeps sponsors, beneficiaries and recurring contributions connected in one system. Your team always knows who sponsors whom, what has been paid and which update is due next — and sponsors see the difference they make."
       },
+      "introArt": {
+        "label": "Illustration: a sponsor sends support to a student doing schoolwork",
+        "plan": "Monthly sponsorship",
+        "paid": "{{amount}} · Paid",
+        "update": "Progress update shared",
+        "updateSub": "School report sent to the sponsor"
+      },
       "problems": [
         {
           "problem": "Sponsor assignments, payments and updates are spread across spreadsheets.",
@@ -190,9 +197,142 @@
         },
         {
           "problem": "Preparing progress reports for sponsors takes weeks of manual work.",
-          "solution": "Send education milestones, progress reports and thank-you updates through a secure sponsor portal."
+          "solution": "Reports and statistics for every sponsorship, with the complete history of payments and contributions, are ready in a few clicks."
+        },
+        {
+          "problem": "Sponsors cannot easily see what they have given over the years.",
+          "solution": "Sponsors view the complete history of their contributions in their own portal, at any time."
+        },
+        {
+          "problem": "Sponsors have to ask your team for receipts and payment records.",
+          "solution": "Sponsors download their donation receipts for the current and past years themselves."
         }
       ],
+      "caseStudy": {
+        "eyebrow": "Before and after",
+        "title": "Running a sponsorship programme, before and after Donorfit",
+        "body": "From lost records to a complete history: see what changes when sponsors, children and payments are managed in one place.",
+        "caption": "Comparison of a sponsorship programme before and after Donorfit",
+        "topicLabel": "Area",
+        "before": "Before Donorfit",
+        "after": "After Donorfit",
+        "rows": [
+          {
+            "topic": "Sponsorship history",
+            "before": {
+              "title": "No complete history.",
+              "text": "When a child changed sponsors or a sponsor stopped giving, the old records were lost or overwritten."
+            },
+            "after": {
+              "title": "Complete history, never lost.",
+              "text": "Each child and sponsor has one record holding every payment, update and change of sponsor from the start."
+            }
+          },
+          {
+            "topic": "Missed payments",
+            "before": {
+              "title": "Missed payments went unnoticed.",
+              "text": "They only came to light weeks or months later, when the bank statements were reconciled."
+            },
+            "after": {
+              "title": "Missed payments flagged right away.",
+              "text": "Month-by-month tracking shows which sponsorships are behind, failed payments are retried automatically and sponsors are reminded before their card expires."
+            }
+          },
+          {
+            "topic": "Sponsor updates",
+            "before": {
+              "title": "Updates depended on individual staff.",
+              "text": "Reports and photos were sent by hand, and when a staff member left, their sponsor relationships went with them."
+            },
+            "after": {
+              "title": "Updates no longer depend on one person.",
+              "text": "Reports and milestones go out through the sponsor portal and by email, WhatsApp or SMS, and every update is saved on the sponsor’s record."
+            }
+          },
+          {
+            "topic": "Co-sponsorships",
+            "before": {
+              "title": "Co-sponsorships were confusing.",
+              "text": "When several sponsors shared one child, nobody could track who had paid what."
+            },
+            "after": {
+              "title": "Co-sponsorships are clear.",
+              "text": "One-to-one, co-sponsored and pooled sponsorships each show exactly what every sponsor paid and where it was allocated."
+            }
+          },
+          {
+            "topic": "Children’s data",
+            "before": {
+              "title": "Children’s information wasn’t protected.",
+              "text": "Locations and family details sat in shared spreadsheets that anyone could open."
+            },
+            "after": {
+              "title": "Children’s information is protected.",
+              "text": "Only authorised staff can see sensitive details, each profile has consent and privacy settings, and every change is recorded in an audit trail."
+            }
+          }
+        ]
+      },
+      "customers": {
+        "eyebrow": "Customer stories",
+        "title": "Sponsorship programmes that run on Donorfit",
+        "body": "Three organisations that manage their orphan and child sponsorships with Donorfit Sponsorship.",
+        "programmeLabel": "Sponsorship programme",
+        "items": [
+          {
+            "logo": "tuisa-hilft",
+            "name": "Tuisa hilft-Stiftung",
+            "location": "Gelsenkirchen, Germany",
+            "url": "https://tuisa.de/",
+            "programme": "Child sponsorships in Somalia, Morocco and Togo",
+            "facts": [
+              "€35 a month per child in Somalia: €25 for food, €5 for clothing and €5 for school costs",
+              "Orphans and children from poor families aged 4 to 18",
+              "Sponsors get regular project updates and a report on their child at the end of each school year"
+            ],
+            "benefits": [
+              "Every €35 payment is recorded against the right child, so the food, clothing and school costs are always covered",
+              "Children in Somalia, Morocco and Togo are managed in one place, with age and status kept up to date",
+              "School-year reports and project updates reach each sponsor through the secure sponsor portal"
+            ]
+          },
+          {
+            "logo": "umut-ev",
+            "name": "UMUT e.V.",
+            "location": "Nuremberg, Germany",
+            "url": "https://www.umutev.de/",
+            "programme": "Orphan sponsorships in six African countries",
+            "facts": [
+              "€50 a month per orphan, with a minimum term of 12 months",
+              "Sponsored children in Niger, Kenya, Côte d’Ivoire, Togo, Burkina Faso and Chad",
+              "Sponsors receive the child’s location, age, family situation and a photo"
+            ],
+            "benefits": [
+              "Monthly payments are collected automatically, and missed payments are flagged straight away",
+              "The start date and minimum term of every sponsorship are on record, so renewals are never overlooked",
+              "Children in six countries can be filtered and reported by country, and their profiles and photos are shared securely with sponsors"
+            ]
+          },
+          {
+            "logo": "teebah-foundation",
+            "name": "Teebah Foundation",
+            "location": "Ilford, United Kingdom",
+            "url": "https://www.teebahfoundation.org/",
+            "programme": "Orphan sponsorships in Bangladesh, Sri Lanka and Pakistan",
+            "facts": [
+              "£35 a month or £420 a year per orphan",
+              "Covers food, shelter, clothing, medication, healthcare and education"
+            ],
+            "benefits": [
+              "Monthly and annual plans run side by side, with recurring payments collected automatically",
+              "Sponsors see their complete contribution history and download their receipts in the sponsor portal",
+              "Reports by country show at a glance how many orphans are sponsored and how many are still waiting"
+            ]
+          }
+        ],
+        "benefitsLabel": "How Donorfit helps"
+      },
       "features": [
         {
           "title": "Education sponsorship",
@@ -221,16 +361,20 @@
       ],
       "steps": [
         {
-          "title": "Create beneficiary or programme profiles",
-          "description": "Add students, beneficiaries or projects with consent and privacy settings."
+          "title": "Add children to projects",
+          "description": "Create orphan and student profiles and group them under the right project."
         },
         {
           "title": "Sponsors choose and commit",
-          "description": "Sponsors select who or what to support and set up a SEPA or card commitment."
+          "description": "Sponsors pick a child or project and start a monthly SEPA or card commitment."
         },
         {
-          "title": "Share progress, keep support going",
-          "description": "Send updates and milestones while contributions continue automatically."
+          "title": "Support arrives every month",
+          "description": "Contributions are collected automatically, so every child gets steady support."
+        },
+        {
+          "title": "Sponsors stay in the loop",
+          "description": "Automatic updates, reminders and receipts keep every sponsor informed."
         }
       ],
       "benefits": [
@@ -302,6 +446,21 @@
       "cta": {
         "title": "Give every sponsor a clear connection",
         "body": "Add your first beneficiaries and invite sponsors to commit in minutes."
+      },
+      "flowArt": {
+        "label": "Illustration: sponsors linked to children in an orphan care project, with monthly contributions and an update sent to a sponsor",
+        "payTitle": "Monthly contributions",
+        "payAmount": "{{amount}} per child, every month",
+        "payStatus": "Collected automatically",
+        "sponsorsLabel": "Sponsors",
+        "project": "Orphan care · Somalia",
+        "projectMeta": "{{count}} children",
+        "child": "{{name}}, {{age}}",
+        "grade": "Grade {{grade}}",
+        "sponsored": "Sponsored",
+        "coSponsors": "Co-sponsors ({{count}})",
+        "notifyTitle": "Update sent to Marc L.",
+        "notifyText": "Yusuf’s school report is ready to view in the sponsor portal."
       }
     },
     "water-well": {
@@ -869,8 +1028,8 @@
     },
     "sponsorship": {
       "featuresTitle": "Sponsorship for education, individuals and communities",
-      "previewTitle": "Every contribution, month by month",
-      "previewSub": "See each sponsor’s commitment next to the student or project they support.",
+      "previewTitle": "Sponsorship that keeps on giving",
+      "previewSub": "Four simple steps link every child to a sponsor and keep support flowing, month after month.",
       "benefitsTitle": "Why charities choose Donorfit Sponsorship",
       "hero": {
         "sponsor": "Sponsor",

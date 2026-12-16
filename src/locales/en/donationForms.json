@@ -207,12 +207,14 @@
     "title": "Make every form look and feel like you",
     "body": "Try it: pick a colour and a giving frequency and watch the form update. Your real forms work the same way.",
     "colourLabel": "Brand colour",
+    "hexLabel": "Hex",
     "frequencyLabel": "Giving frequency",
     "colours": {
       "teal": "Teal",
       "navy": "Navy",
       "coral": "Coral",
-      "violet": "Violet"
+      "violet": "Violet",
+      "custom": "Pick your own colour"
     },
     "oneTime": "One-time",
     "monthly": "Monthly",
