@@ -3,9 +3,9 @@ import { BellRing, Check, FolderHeart, Repeat, Users } from 'lucide-react';
 import { useFormat, useT } from '../../i18n/index.tsx';
 
 /** Small illustrated child face; colours vary per child. */
-function ChildFace({ skin, hair }: { skin: string; hair: string }) {
+export function ChildFace({ skin, hair, className = 'h-9 w-9' }: { skin: string; hair: string; className?: string }) {
   return (
-    <svg viewBox="0 0 40 40" aria-hidden="true" className="h-9 w-9 shrink-0 rounded-full bg-brand-50 ring-2 ring-white">
+    <svg viewBox="0 0 40 40" aria-hidden="true" className={`${className} shrink-0 rounded-full bg-brand-50 ring-2 ring-white`}>
       <circle cx="20" cy="22" r="11" fill={skin} />
       <path d="M9 20 C 9 11 15 8 20 8 C 26 8 31 11 31 19 C 27 14 22 13 18 14 C 14 15 11 17 9 20 Z" fill={hair} />
       <circle cx="16" cy="23" r="1.4" fill="#1f2937" />

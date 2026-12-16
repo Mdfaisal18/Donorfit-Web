@@ -12,27 +12,25 @@ import {
   Benefits,
   Audiences,
   FAQ,
-  Related,
   FinalCTA,
   ExampleNote,
   useProductPage,
-  useProductPhoto,
   useProductBadge,
 } from '../../components/product/ProductKit.tsx';
 
 import SponsorshipIllustration from '../../components/product/SponsorshipIllustration.tsx';
 import SponsorshipCaseStudy from '../../components/product/SponsorshipCaseStudy.tsx';
+import SponsorshipHeroArt from '../../components/product/SponsorshipHeroArt.tsx';
 import SponsorshipFlow from '../../components/product/SponsorshipFlow.tsx';
 import SponsorshipCustomers from '../../components/product/SponsorshipCustomers.tsx';
 export default function SponsorshipPage() {
   const p = useProductPage('sponsorship');
-  const photo = useProductPhoto('sponsorship');
   const badge = useProductBadge('sponsorship');
   const t = useT('products');
   const { eur, int } = useFormat();
   return (
     <div className="home-v2 overflow-x-clip bg-white">
-      {/* Hero: centred headline over aqua, wide photo band with the sponsor ↔ student link */}
+      {/* Hero: centred headline over aqua, wide dashboard illustration with the sponsor ↔ student link */}
       <section aria-labelledby="spo-hero" className="relative bg-gradient-to-b from-aqua to-white pt-16 sm:pt-24">
         <div className={`${CONTAINER} text-center`}>
           <span className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-brand-800 ring-1 ring-brand-200">
@@ -48,9 +46,7 @@ export default function SponsorshipPage() {
           </div>
         </div>
         <div className={`${CONTAINER} relative mt-16`}>
-          <div className="overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-40px_rgb(0_24_64/0.6)]">
-            <img src={photo.src} srcSet={photo.srcSet} sizes="(min-width: 1280px) 1200px, 100vw" alt={photo.alt} width={1600} height={1200} fetchPriority="high" className="h-72 w-full object-cover sm:h-[26rem]" style={{ objectPosition: '55% 40%' }} />
-          </div>
+          <SponsorshipHeroArt />
           {/* sponsor ↔ student link */}
           <div aria-hidden="true" className="relative mx-auto -mt-14 flex max-w-3xl flex-col items-stretch gap-3 px-4 sm:flex-row sm:items-center sm:gap-0">
             <div className="flex-1 rounded-2xl bg-white p-4 text-left shadow-xl ring-1 ring-neutral-200">
@@ -109,7 +105,7 @@ export default function SponsorshipPage() {
       <PSection tone="navy" labelledBy="spo-benefits">
         <div className={CONTAINER}>
           <SectionTitle id="spo-benefits" dark title={t('sections.sponsorship.benefitsTitle')} />
-          <div className="mt-10 grid gap-4 md:grid-cols-3">
+          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
             {p.benefits.map((b) => (
               <div key={b.title} className="rounded-[1.5rem] border border-white/10 bg-white/5 p-7">
                 <h3 className="text-lg font-bold text-white">{b.title}</h3>
@@ -122,8 +118,7 @@ export default function SponsorshipPage() {
         </div>
       </PSection>
 
-      <FAQ p={p} />
-      <Related p={p} />
+      <FAQ p={p} centered />
       <FinalCTA p={p} />
     </div>
   );

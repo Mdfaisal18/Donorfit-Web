@@ -277,7 +277,7 @@
       "customers": {
         "eyebrow": "Kundenbeispiele",
         "title": "Patenschaftsprogramme, die mit Donorfit laufen",
-        "body": "Drei Organisationen, die ihre Waisen- und Kinderpatenschaften mit Donorfit Sponsorship verwalten.",
+        "body": "Organisationen, die ihre Waisen- und Kinderpatenschaften mit Donorfit Sponsorship verwalten.",
         "programmeLabel": "Patenschaftsprogramm",
         "items": [
           {
@@ -379,6 +379,10 @@
       ],
       "benefits": [
         {
+          "title": "Kein zusätzlicher Verwaltungsaufwand",
+          "description": "Donorfit verbindet Waisen mit Pat:innen und hält jede Zuordnung aktuell, sodass Sie dafür keine eigene Person brauchen."
+        },
+        {
           "title": "Transparente Zuordnung",
           "description": "Jeder Beitrag lässt sich von der Patenschaft bis zur vorgesehenen begünstigten Person oder Initiative nachverfolgen."
         },
@@ -431,16 +435,8 @@
           "answer": "Ja. Teilen Sie Neuigkeiten per E-Mail, WhatsApp oder SMS – einzeln oder an Gruppen von Pat:innen."
         },
         {
-          "question": "Werden Spendenhistorie und Kommunikation erfasst?",
-          "answer": "Jedes Spenderprofil zeigt Spenden, Quittungen, Nachrichten und Notizen, sodass alle in Ihrem Team ein Gespräch mit vollem Kontext fortsetzen können."
-        },
-        {
-          "question": "Können wir Spender:innen segmentieren?",
-          "answer": "Ja. Filtern Sie nach Spendenhöhe, Häufigkeit, Stadt oder Kampagne und nutzen Sie diese Segmente für gezielte Kampagnen."
-        },
-        {
-          "question": "Hilft Donorfit dabei, Spender:innen zu halten?",
-          "answer": "Ja. Es markiert inaktive oder abwanderungs­gefährdete Spender:innen und verschickt Verlängerungs­erinnerungen und Dankesnachrichten, damit Sie sich melden können, bevor Spender:innen abspringen."
+          "question": "Erfasst Donorfit die Historie und Kommunikation mit Pat:innen?",
+          "answer": "Jedes Profil einer Patin oder eines Paten zeigt Beiträge, Belege, Nachrichten und Notizen, damit alle im Team ein Gespräch mit vollem Kontext aufnehmen können."
         }
       ],
       "cta": {
@@ -461,6 +457,29 @@
         "coSponsors": "Co-Pat:innen ({{count}})",
         "notifyTitle": "Update an Marc L. gesendet",
         "notifyText": "Yusufs Schulbericht ist jetzt im Patenportal verfügbar."
+      },
+      "heroArt": {
+        "label": "Illustration: ein Patenschafts-Dashboard mit Kennzahlen, dem Profil eines Patenkindes und einem Live-Aktivitätsverlauf",
+        "child": "{{name}}, {{age}}",
+        "childMeta": "{{grade}}. Klasse · Waisenhilfe, Somalia",
+        "sponsoredBy": "Pate: {{name}}",
+        "months": "Monate finanziert",
+        "milestone": "Schulbericht mit dem Paten geteilt",
+        "feedTitle": "Aktivität",
+        "live": "Live",
+        "feed": [
+          "30 € von Marc L. eingegangen",
+          "Schulbericht für Yusuf versendet",
+          "Neue Patin für Amara gefunden"
+        ],
+        "statTotal": "Patenkinder gesamt",
+        "statTotalBadge": "{{count}} Waisen",
+        "statAssigned": "Vermittelt / gesamt",
+        "statAssignedBadge": "{{pct}} % vermittelt",
+        "statActive": "Aktive Patenschaften",
+        "statActiveBadge": "{{pct}} % aktiv",
+        "statTarget": "Monatliches Ziel",
+        "statTargetBadge": "Ø {{amount}}/Monat"
       }
     },
     "water-well": {

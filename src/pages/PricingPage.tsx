@@ -42,7 +42,6 @@ import {
 } from 'lucide-react';
 
 import CustomerLogoSection from '../components/social/CustomerLogoSection.tsx';
-import GeneralTestimonialSection from '../components/social/GeneralTestimonialSection.tsx';
 import ZeroFeeHighlight from '../components/fees/ZeroFeeHighlight.tsx';
 import { FreeModel } from '../components/fees/FreeModel.tsx';
 import KeyFigures from '../components/home/KeyFigures.tsx';
@@ -449,8 +448,6 @@ export default function PricingPage() {
         </ul>
       </section>
 
-      {/* Testimonials (site-wide) */}
-      <GeneralTestimonialSection id={`${uid}-testimonials`} className="!py-0" />
 
       {/* 6. FAQ */}
       <section aria-labelledby={`${uid}-faq`} className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -277,7 +277,7 @@
       "customers": {
         "eyebrow": "Customer stories",
         "title": "Sponsorship programmes that run on Donorfit",
-        "body": "Three organisations that manage their orphan and child sponsorships with Donorfit Sponsorship.",
+        "body": "Organisations that manage their orphan and child sponsorships with Donorfit Sponsorship.",
         "programmeLabel": "Sponsorship programme",
         "items": [
           {
@@ -379,6 +379,10 @@
       ],
       "benefits": [
         {
+          "title": "No extra admin needed",
+          "description": "Donorfit links orphans and sponsors and keeps every match up to date, so you do not need a separate person to manage it."
+        },
+        {
           "title": "Transparent allocation",
           "description": "Every contribution is traced from the sponsor to the designated beneficiary or initiative."
         },
@@ -431,16 +435,8 @@
           "answer": "Yes. Share updates by email, WhatsApp, or SMS, individually or to groups of sponsors."
         },
         {
-          "question": "Does it track donor history and communication?",
-          "answer": "Every donor profile shows their donations, receipts, messages, and notes, so anyone on your team can pick up a conversation with full context."
-        },
-        {
-          "question": "Can we segment donors?",
-          "answer": "Yes. Filter by donation amount, frequency, city, or campaign, and use these segments for targeted campaigns."
-        },
-        {
-          "question": "Does it help with donor retention?",
-          "answer": "Yes. It flags lapsed or at-risk donors and sends renewal reminders and thank-you messages, so you can reach out before donors drift away."
+          "question": "Does it track sponsor history and communication?",
+          "answer": "Every sponsor profile shows their contributions, receipts, messages, and notes, so anyone on your team can pick up a conversation with full context."
         }
       ],
       "cta": {
@@ -461,6 +457,29 @@
         "coSponsors": "Co-sponsors ({{count}})",
         "notifyTitle": "Update sent to Marc L.",
         "notifyText": "Yusuf’s school report is ready to view in the sponsor portal."
+      },
+      "heroArt": {
+        "label": "Illustration: a sponsorship dashboard with key figures, a sponsored child’s profile and a live activity feed",
+        "child": "{{name}}, {{age}}",
+        "childMeta": "Grade {{grade}} · Orphan care, Somalia",
+        "sponsoredBy": "Sponsored by {{name}}",
+        "months": "months funded",
+        "milestone": "School report shared with sponsor",
+        "feedTitle": "Activity",
+        "live": "Live",
+        "feed": [
+          "€30 received from Marc L.",
+          "School report sent for Yusuf",
+          "New sponsor matched with Amara"
+        ],
+        "statTotal": "Total sponsorees",
+        "statTotalBadge": "{{count}} orphans",
+        "statAssigned": "Assigned / total",
+        "statAssignedBadge": "{{pct}}% of total",
+        "statActive": "Active sponsorships",
+        "statActiveBadge": "{{pct}}% active",
+        "statTarget": "Monthly target",
+        "statTargetBadge": "{{amount}}/mo avg"
       }
     },
     "water-well": {

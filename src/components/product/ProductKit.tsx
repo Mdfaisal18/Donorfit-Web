@@ -393,11 +393,45 @@ export function Audiences({ p, dark = false, stacked = false }: { p: ProductPage
 /* FAQ                                                                 */
 /* ------------------------------------------------------------------ */
 
-export function FAQ({ p, title }: { p: ProductPageContent; title?: string }) {
+export function FAQ({ p, title, centered = false }: { p: ProductPageContent; title?: string; centered?: boolean }) {
   const t = useT('products');
   const tc = useT('common');
   const id = `${p.slug}-faq-title`;
   registerFaqs(p.faqs);
+  if (centered) {
+    return (
+      <PSection labelledBy={id}>
+        <div className={CONTAINER}>
+          <SectionTitle id={id} align="center" title={title ?? t('ui.faqTitle', { name: p.name })} />
+          <div className="mx-auto mt-10 max-w-3xl">
+            <div className="space-y-3">
+              {p.faqs.map((q) => (
+                <details
+                  key={q.question}
+                  name={`${p.slug}-faq`}
+                  className="group rounded-2xl border border-neutral-200 bg-white transition-[background-color,border-color] open:border-brand-200 open:bg-aqua"
+                >
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-6 rounded-2xl px-6 py-5 text-base font-bold text-navy-950 transition-colors hover:text-brand-700 sm:text-lg [&::-webkit-details-marker]:hidden">
+                    <span className="min-w-0">{q.question}</span>
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-navy-950 text-white transition-transform group-open:rotate-45 motion-reduce:transition-none">
+                      <Plus className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                  </summary>
+                  <p className="px-6 pb-6 pr-14 text-[15px] leading-relaxed text-neutral-600">{q.answer}</p>
+                </details>
+              ))}
+            </div>
+            <div className="mt-8 flex flex-col items-center gap-3 rounded-2xl bg-aqua px-6 py-6 text-center ring-1 ring-brand-100 sm:flex-row sm:justify-between sm:text-left">
+              <p className="text-[15px] text-neutral-700">{t('ui.faqSub')}</p>
+              <HomeLink to="/contact" className="inline-flex items-center gap-1.5 text-[15px] font-bold text-brand-700 transition-colors hover:text-brand-900">
+                {tc('actions.contactTeam')} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </HomeLink>
+            </div>
+          </div>
+        </div>
+      </PSection>
+    );
+  }
   return (
     <PSection labelledBy={id}>
       <div className={`${CONTAINER} grid gap-12 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-20`}>
